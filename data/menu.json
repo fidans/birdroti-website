@@ -1039,9 +1039,9 @@
       "ru": "Тендерс, 1 шт."
      },
      "metin": {
-      "tr": "1 adet çıtır tavuk ve seçeceğiniz 1 sos",
-      "en": "1 piece of crispy chicken and 1 sauce of your choice",
-      "ru": "1 кусочек хрустящей курицы и 1 соус на выбор"
+      "tr": "1 adet çıtır tavuk, seçeceğiniz 2 sos",
+      "en": "1 piece of crispy chicken, 2 sauces of your choice",
+      "ru": "1 кусочек хрустящей курицы, 2 соуса на выбор"
      },
      "fiyat": 160,
      "gorsel": "tenders-tekli",
@@ -1064,9 +1064,9 @@
     }
    ],
    "icerikNot": {
-    "tr": "Hepsi baharatlı patates kızartması ile servis edilir. 2'li ve 4'lü tenders ile 2 sos, tekli tenders ile 1 sos seçersiniz; seçtiğiniz sosların alerjenleri aşağıdakilere eklenir.",
-    "en": "All are served with seasoned French fries. You choose 2 sauces with 2 or 4 tenders and 1 sauce with a single tender. The allergens of your sauces are in addition to those listed below.",
-    "ru": "Все блюда подаются с картофелем фри со специями. К 2 или 4 тендерс вы выбираете 2 соуса, к 1 тендерс 1 соус. Аллергены выбранных соусов добавляются к указанным ниже."
+    "tr": "Hepsi baharatlı patates kızartması ile servis edilir. Tenders ile 2 sos seçersiniz; seçtiğiniz sosların alerjenleri aşağıdakilere eklenir.",
+    "en": "All are served with seasoned French fries. You choose 2 sauces with your tenders. The allergens of your sauces are in addition to those listed below.",
+    "ru": "Все блюда подаются с картофелем фри со специями. К тендерс вы выбираете 2 соуса. Аллергены выбранных соусов добавляются к указанным ниже."
    }
   },
   {
