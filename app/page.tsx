@@ -9,6 +9,7 @@ import QualitySection from "@/components/sections/QualitySection";
 import ReviewsSection from "@/components/sections/ReviewsSection";
 import TrioVideo from "@/components/sections/TrioVideo";
 import { menu } from "@/lib/menu";
+import { sosyal } from "@/lib/sosyal";
 
 export const metadata: Metadata = { alternates: { canonical: "/" } };
 
@@ -32,6 +33,7 @@ const isletme = {
   servesCuisine: "Tavuk",
   hasMenu: "https://www.birdroti.com/menu",
   address: { "@type": "PostalAddress", streetAddress: "Saray, Yunus Emre Cd. 32 D", postalCode: "07400", addressLocality: "Alanya", addressRegion: "Antalya", addressCountry: "TR" },
+  sameAs: sosyal.map((x) => x.href),
   openingHours: "Mo-Su 10:00-23:00",
 };
 
@@ -197,8 +199,9 @@ export default function Home() {
             <nav aria-label="Sosyal medya">
               <h3 className="text-lg">Bizi takip edin</h3>
               <ul className="mt-3">
-                <li><a href="https://www.instagram.com/birdrotialanya/" target="_blank" rel="noopener noreferrer" className={altBaglanti}>Instagram</a></li>
-                <li><a href="https://www.facebook.com/birdroti.alanya" target="_blank" rel="noopener noreferrer" className={altBaglanti}>Facebook</a></li>
+                {sosyal.map((x) => (
+                  <li key={x.ad}><a href={x.href} target="_blank" rel="noopener noreferrer" className={altBaglanti}>{x.ad}</a></li>
+                ))}
               </ul>
             </nav>
           </div>
