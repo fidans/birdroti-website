@@ -1,0 +1,2882 @@
+{
+ "guncelleme": "30.12.2026",
+ "alerjenler": {
+  "bugday": {
+   "tr": "Buğday (gluten)",
+   "en": "Wheat (gluten)",
+   "ru": "Пшеница (глютен)"
+  },
+  "gluten": {
+   "tr": "Gluten",
+   "en": "Gluten",
+   "ru": "Глютен"
+  },
+  "susam": {
+   "tr": "Susam",
+   "en": "Sesame",
+   "ru": "Кунжут"
+  },
+  "sut": {
+   "tr": "Süt",
+   "en": "Milk",
+   "ru": "Молоко"
+  },
+  "yumurta": {
+   "tr": "Yumurta",
+   "en": "Egg",
+   "ru": "Яйцо"
+  },
+  "hardal": {
+   "tr": "Hardal",
+   "en": "Mustard",
+   "ru": "Горчица"
+  },
+  "kereviz": {
+   "tr": "Kereviz",
+   "en": "Celery",
+   "ru": "Сельдерей"
+  },
+  "soya": {
+   "tr": "Soya",
+   "en": "Soya",
+   "ru": "Соя"
+  },
+  "sulfit": {
+   "tr": "Sülfit",
+   "en": "Sulphites",
+   "ru": "Сульфиты"
+  },
+  "balik": {
+   "tr": "Balık",
+   "en": "Fish",
+   "ru": "Рыба"
+  },
+  "yerfistigi": {
+   "tr": "Yer fıstığı",
+   "en": "Peanuts",
+   "ru": "Арахис"
+  },
+  "findik": {
+   "tr": "Fındık",
+   "en": "Hazelnuts",
+   "ru": "Фундук"
+  },
+  "ceviz": {
+   "tr": "Ceviz",
+   "en": "Walnuts",
+   "ru": "Грецкий орех"
+  },
+  "antepfistigi": {
+   "tr": "Antep fıstığı",
+   "en": "Pistachios",
+   "ru": "Фисташки"
+  },
+  "badem": {
+   "tr": "Badem",
+   "en": "Almonds",
+   "ru": "Миндаль"
+  },
+  "camfistigi": {
+   "tr": "Çam fıstığı",
+   "en": "Pine nuts",
+   "ru": "Кедровые орехи"
+  }
+ },
+ "bolumler": [
+  {
+   "id": "rotisserie",
+   "ad": {
+    "tr": "Rotisserie",
+    "en": "Rotisserie",
+    "ru": "Курица гриль"
+   },
+   "aciklama": {
+    "tr": "Hepsi yarım tavuk. Patates kızartması, yarım lavaş, coleslaw veya salatalık salatası ve seçeceğiniz 2 sos ile servis edilir.",
+    "en": "Each is half a chicken, served with French fries, half a lavash, coleslaw or cucumber salad, and 2 sauces of your choice.",
+    "ru": "Каждое блюдо: половина курицы с картофелем фри, половиной лаваша, коулслоу или салатом из огурцов и 2 соусами на выбор."
+   },
+   "sosEkle": true,
+   "urunler": [
+    {
+     "id": "klasik-roti",
+     "ad": {
+      "tr": "Klasik Roti",
+      "en": "Classic Roti",
+      "ru": "Классический Роти"
+     },
+     "metin": {
+      "tr": "Tereyağlı çevirme tavuk",
+      "en": "Buttered rotisserie chicken",
+      "ru": "Курица гриль со сливочным маслом"
+     },
+     "fiyat": 410,
+     "gorsel": "klasik-roti",
+     "icindekiler": {
+      "tr": "Yarım tavuk, **tereyağı (süt)**, baharatlı patates kızartması, yarım lavaş **(buğday, gluten)**",
+      "en": "Half chicken, **butter (milk)**, seasoned French fries, half lavash flatbread **(wheat, gluten)**",
+      "ru": "Половина курицы, **сливочное масло (молоко)**, картофель фри со специями, половина лаваша **(пшеница, глютен)**"
+     },
+     "alerjen": [
+      "bugday",
+      "sut"
+     ],
+     "iz": [
+      "susam",
+      "hardal",
+      "soya",
+      "camfistigi"
+     ],
+     "uyari": []
+    },
+    {
+     "acili": true,
+     "id": "acili-roti",
+     "ad": {
+      "tr": "Acılı Roti",
+      "en": "Spicy Roti",
+      "ru": "Острый Роти"
+     },
+     "metin": {
+      "tr": "Acı biber soslu, tereyağlı çevirme tavuk",
+      "en": "Buttered rotisserie chicken with hot chilli sauce",
+      "ru": "Курица гриль со сливочным маслом и острым соусом"
+     },
+     "fiyat": 430,
+     "gorsel": "acili-roti",
+     "icindekiler": {
+      "tr": "Yarım tavuk, **tereyağı (süt)**, ayçiçek yağı, sriracha acı biber sosu, acı tatlı sos, baharatlı patates kızartması, yarım lavaş **(buğday, gluten)**",
+      "en": "Half chicken, **butter (milk)**, sunflower oil, sriracha hot chilli sauce, sweet chilli sauce, seasoned French fries, half lavash flatbread **(wheat, gluten)**",
+      "ru": "Половина курицы, **сливочное масло (молоко)**, подсолнечное масло, острый соус шрирача, сладкий соус чили, картофель фри со специями, половина лаваша **(пшеница, глютен)**"
+     },
+     "alerjen": [
+      "bugday",
+      "sut"
+     ],
+     "iz": [
+      "susam",
+      "hardal",
+      "kereviz",
+      "soya",
+      "yerfistigi",
+      "findik",
+      "ceviz",
+      "camfistigi"
+     ],
+     "uyari": []
+    },
+    {
+     "id": "balli-hardalli-roti",
+     "ad": {
+      "tr": "Ballı Hardallı Roti",
+      "en": "Honey Mustard Roti",
+      "ru": "Медово-горчичный Роти"
+     },
+     "metin": {
+      "tr": "Bal, taneli hardal ve tereyağlı çevirme tavuk",
+      "en": "Buttered rotisserie chicken with honey and wholegrain mustard",
+      "ru": "Курица гриль со сливочным маслом, мёдом и зернистой горчицей"
+     },
+     "fiyat": 430,
+     "gorsel": "balli-hardalli-roti",
+     "icindekiler": {
+      "tr": "Yarım tavuk, **tereyağı (süt)**, ayçiçek yağı, bal, **taneli hardal (hardal, sülfit)**, baharatlı patates kızartması, yarım lavaş **(buğday, gluten)**",
+      "en": "Half chicken, **butter (milk)**, sunflower oil, honey, **wholegrain mustard (mustard, sulphites)**, seasoned French fries, half lavash flatbread **(wheat, gluten)**",
+      "ru": "Половина курицы, **сливочное масло (молоко)**, подсолнечное масло, мёд, **зернистая горчица (горчица, сульфиты)**, картофель фри со специями, половина лаваша **(пшеница, глютен)**"
+     },
+     "alerjen": [
+      "bugday",
+      "sut",
+      "hardal",
+      "sulfit"
+     ],
+     "iz": [
+      "susam",
+      "soya",
+      "camfistigi"
+     ],
+     "uyari": []
+    },
+    {
+     "sevilen": true,
+     "id": "otlu-roti",
+     "ad": {
+      "tr": "Otlu Roti",
+      "en": "Herb Roti",
+      "ru": "Роти с травами"
+     },
+     "metin": {
+      "tr": "Kekik, biberiye, fesleğen ve tereyağlı çevirme tavuk",
+      "en": "Buttered rotisserie chicken with thyme, rosemary and basil",
+      "ru": "Курица гриль со сливочным маслом, тимьяном, розмарином и базиликом"
+     },
+     "fiyat": 430,
+     "gorsel": "otlu-roti",
+     "icindekiler": {
+      "tr": "Yarım tavuk, **tereyağı (süt)**, ayçiçek yağı, kekik, biberiye, fesleğen, karabiber, sarımsak, soğan tozu, baharatlı patates kızartması, yarım lavaş **(buğday, gluten)**",
+      "en": "Half chicken, **butter (milk)**, sunflower oil, thyme, rosemary, basil, black pepper, garlic, onion powder, seasoned French fries, half lavash flatbread **(wheat, gluten)**",
+      "ru": "Половина курицы, **сливочное масло (молоко)**, подсолнечное масло, тимьян, розмарин, базилик, чёрный перец, чеснок, луковый порошок, картофель фри со специями, половина лаваша **(пшеница, глютен)**"
+     },
+     "alerjen": [
+      "bugday",
+      "sut"
+     ],
+     "iz": [
+      "susam",
+      "hardal",
+      "soya",
+      "camfistigi"
+     ],
+     "uyari": []
+    }
+   ],
+   "dipnot": {
+    "tr": "Tavuğun çiğ ağırlığı 650 g'dır.",
+    "en": "Raw weight of the chicken: 650 g.",
+    "ru": "Вес сырой курицы: 650 г."
+   },
+   "icerikNot": {
+    "tr": "Hepsi yarım tavuk. Patates kızartması, yarım lavaş, coleslaw veya salatalık salatası ve seçeceğiniz 2 sos ile servis edilir.",
+    "en": "Each is half a chicken, served with French fries, half a lavash, coleslaw or cucumber salad, and 2 sauces of your choice.",
+    "ru": "Каждое блюдо: половина курицы с картофелем фри, половиной лаваша, коулслоу или салатом из огурцов и 2 соусами на выбор."
+   }
+  },
+  {
+   "id": "burger",
+   "ad": {
+    "tr": "Burger",
+    "en": "Burgers",
+    "ru": "Бургеры"
+   },
+   "aciklama": {
+    "tr": "Patates kızartması, ketçap ve mayonez ile servis edilir.",
+    "en": "Served with French fries, ketchup and mayonnaise.",
+    "ru": "Подаётся с картофелем фри, кетчупом и майонезом."
+   },
+   "sosEkle": false,
+   "urunler": [
+    {
+     "sevilen": true,
+     "id": "citir-burger",
+     "ad": {
+      "tr": "Çıtır Burger",
+      "en": "Crispy Burger",
+      "ru": "Хрустящий бургер"
+     },
+     "metin": {
+      "tr": "Pane çıtır tavuk, burger sosu, cheddarlı eritme peyniri, marul, karamelize soğan, domates, turşu",
+      "en": "Crispy breaded chicken, burger sauce, processed cheese with cheddar, lettuce, caramelised onion, tomato, pickles",
+      "ru": "Хрустящая курица в панировке, соус для бургера, плавленый сыр с чеддером, салат, карамелизированный лук, помидор, маринованные овощи"
+     },
+     "fiyat": 350,
+     "gorsel": "citir-burger",
+     "icindekiler": {
+      "tr": "**Susamlı burger ekmeği (buğday, gluten, susam)**, **pane çıtır tavuk (buğday, gluten, kereviz)**, **burger sosu (yumurta, hardal)**, **cheddarlı eritme peyniri (süt)**, iceberg marul, karamelize soğan (soğan, yağ, şeker), domates, turşu",
+      "en": "**Sesame burger bun (wheat, gluten, sesame)**, **crispy breaded chicken (wheat, gluten, celery)**, **burger sauce (egg, mustard)**, **processed cheese with cheddar (milk)**, iceberg lettuce, caramelised onion (onion, oil, sugar), tomato, pickles",
+      "ru": "**Булочка для бургера с кунжутом (пшеница, глютен, кунжут)**, **хрустящая курица в панировке (пшеница, глютен, сельдерей)**, **соус для бургера (яйцо, горчица)**, **плавленый сыр с чеддером (молоко)**, салат айсберг, карамелизированный лук (лук, масло, сахар), помидор, маринованные овощи"
+     },
+     "alerjen": [
+      "bugday",
+      "susam",
+      "sut",
+      "yumurta",
+      "hardal",
+      "kereviz"
+     ],
+     "iz": [
+      "soya",
+      "balik",
+      "camfistigi"
+     ],
+     "uyari": []
+    },
+    {
+     "acili": true,
+     "id": "acili-citir-burger",
+     "ad": {
+      "tr": "Acılı Çıtır Burger",
+      "en": "Spicy Crispy Burger",
+      "ru": "Острый хрустящий бургер"
+     },
+     "metin": {
+      "tr": "Pane çıtır tavuk, acılı burger sosu, cheddarlı eritme peyniri, marul, karamelize soğan, domates, turşu",
+      "en": "Crispy breaded chicken, spicy burger sauce, processed cheese with cheddar, lettuce, caramelised onion, tomato, pickles",
+      "ru": "Хрустящая курица в панировке, острый соус для бургера, плавленый сыр с чеддером, салат, карамелизированный лук, помидор, маринованные овощи"
+     },
+     "fiyat": 370,
+     "gorsel": "acili-citir-burger",
+     "icindekiler": {
+      "tr": "**Susamlı burger ekmeği (buğday, gluten, susam)**, **pane çıtır tavuk (buğday, gluten, kereviz)**, **burger sosu (yumurta, hardal)**, sriracha, **cheddarlı eritme peyniri (süt)**, iceberg marul, karamelize soğan (soğan, yağ, şeker), domates, turşu",
+      "en": "**Sesame burger bun (wheat, gluten, sesame)**, **crispy breaded chicken (wheat, gluten, celery)**, **burger sauce (egg, mustard)**, sriracha, **processed cheese with cheddar (milk)**, iceberg lettuce, caramelised onion (onion, oil, sugar), tomato, pickles",
+      "ru": "**Булочка для бургера с кунжутом (пшеница, глютен, кунжут)**, **хрустящая курица в панировке (пшеница, глютен, сельдерей)**, **соус для бургера (яйцо, горчица)**, шрирача, **плавленый сыр с чеддером (молоко)**, салат айсберг, карамелизированный лук (лук, масло, сахар), помидор, маринованные овощи"
+     },
+     "alerjen": [
+      "bugday",
+      "susam",
+      "sut",
+      "yumurta",
+      "hardal",
+      "kereviz"
+     ],
+     "iz": [
+      "soya",
+      "balik",
+      "camfistigi"
+     ],
+     "uyari": []
+    },
+    {
+     "id": "roti-burger",
+     "ad": {
+      "tr": "Roti Burger",
+      "en": "Roti Burger",
+      "ru": "Роти бургер"
+     },
+     "metin": {
+      "tr": "Çevirme tavuk, burger sosu, cheddarlı eritme peyniri, marul, karamelize soğan, domates, turşu",
+      "en": "Rotisserie chicken, burger sauce, processed cheese with cheddar, lettuce, caramelised onion, tomato, pickles",
+      "ru": "Курица гриль, соус для бургера, плавленый сыр с чеддером, салат, карамелизированный лук, помидор, маринованные овощи"
+     },
+     "fiyat": 375,
+     "gorsel": "roti-burger",
+     "icindekiler": {
+      "tr": "**Susamlı burger ekmeği (buğday, gluten, susam)**, rotisserie tavuk (tuz, yağ, tatlı toz biber), **burger sosu (yumurta, hardal)**, **cheddarlı eritme peyniri (süt)**, iceberg marul, karamelize soğan (soğan, yağ, şeker), domates, turşu",
+      "en": "**Sesame burger bun (wheat, gluten, sesame)**, rotisserie chicken (salt, oil, sweet ground red pepper), **burger sauce (egg, mustard)**, **processed cheese with cheddar (milk)**, iceberg lettuce, caramelised onion (onion, oil, sugar), tomato, pickles",
+      "ru": "**Булочка для бургера с кунжутом (пшеница, глютен, кунжут)**, курица гриль на вертеле (соль, масло, сладкий молотый красный перец), **соус для бургера (яйцо, горчица)**, **плавленый сыр с чеддером (молоко)**, салат айсберг, карамелизированный лук (лук, масло, сахар), помидор, маринованные овощи"
+     },
+     "alerjen": [
+      "bugday",
+      "susam",
+      "sut",
+      "yumurta",
+      "hardal"
+     ],
+     "iz": [
+      "kereviz",
+      "soya",
+      "balik",
+      "camfistigi"
+     ],
+     "uyari": []
+    },
+    {
+     "acili": true,
+     "id": "acili-roti-burger",
+     "ad": {
+      "tr": "Acılı Roti Burger",
+      "en": "Spicy Roti Burger",
+      "ru": "Острый Роти бургер"
+     },
+     "metin": {
+      "tr": "Çevirme tavuk, acılı burger sosu, cheddarlı eritme peyniri, marul, karamelize soğan, domates, turşu",
+      "en": "Rotisserie chicken, spicy burger sauce, processed cheese with cheddar, lettuce, caramelised onion, tomato, pickles",
+      "ru": "Курица гриль, острый соус для бургера, плавленый сыр с чеддером, салат, карамелизированный лук, помидор, маринованные овощи"
+     },
+     "fiyat": 395,
+     "gorsel": "acili-roti-burger",
+     "icindekiler": {
+      "tr": "**Susamlı burger ekmeği (buğday, gluten, susam)**, rotisserie tavuk (tuz, yağ, tatlı toz biber), **burger sosu (yumurta, hardal)**, sriracha, **cheddarlı eritme peyniri (süt)**, iceberg marul, karamelize soğan (soğan, yağ, şeker), domates, turşu",
+      "en": "**Sesame burger bun (wheat, gluten, sesame)**, rotisserie chicken (salt, oil, sweet ground red pepper), **burger sauce (egg, mustard)**, sriracha, **processed cheese with cheddar (milk)**, iceberg lettuce, caramelised onion (onion, oil, sugar), tomato, pickles",
+      "ru": "**Булочка для бургера с кунжутом (пшеница, глютен, кунжут)**, курица гриль на вертеле (соль, масло, сладкий молотый красный перец), **соус для бургера (яйцо, горчица)**, шрирача, **плавленый сыр с чеддером (молоко)**, салат айсберг, карамелизированный лук (лук, масло, сахар), помидор, маринованные овощи"
+     },
+     "alerjen": [
+      "bugday",
+      "susam",
+      "sut",
+      "yumurta",
+      "hardal"
+     ],
+     "iz": [
+      "kereviz",
+      "soya",
+      "balik",
+      "camfistigi"
+     ],
+     "uyari": []
+    },
+    {
+     "acili": true,
+     "id": "hot-honey-burger",
+     "ad": {
+      "tr": "Acılı Ballı Burger",
+      "en": "Hot Honey Burger",
+      "ru": "Остро-медовый бургер"
+     },
+     "metin": {
+      "tr": "Pane çıtır tavuk, sweet chili ve bal, burger sosu, cheddarlı eritme peyniri, marul, karamelize soğan, domates, turşu",
+      "en": "Crispy breaded chicken, sweet chilli and honey, burger sauce, processed cheese with cheddar, lettuce, caramelised onion, tomato, pickles",
+      "ru": "Хрустящая курица в панировке, сладкий чили и мёд, соус для бургера, плавленый сыр с чеддером, салат, карамелизированный лук, помидор, маринованные овощи"
+     },
+     "fiyat": 360,
+     "gorsel": "hot-honey-burger",
+     "icindekiler": {
+      "tr": "**Susamlı burger ekmeği (buğday, gluten, susam)**, **pane çıtır tavuk (buğday, gluten, kereviz)**, **burger sosu (yumurta, hardal)**, acı tatlı biber sosu, bal, **cheddarlı eritme peyniri (süt)**, iceberg marul, karamelize soğan (soğan, yağ, şeker), domates, turşu",
+      "en": "**Sesame burger bun (wheat, gluten, sesame)**, **crispy breaded chicken (wheat, gluten, celery)**, **burger sauce (egg, mustard)**, sweet chilli sauce, honey, **processed cheese with cheddar (milk)**, iceberg lettuce, caramelised onion (onion, oil, sugar), tomato, pickles",
+      "ru": "**Булочка для бургера с кунжутом (пшеница, глютен, кунжут)**, **хрустящая курица в панировке (пшеница, глютен, сельдерей)**, **соус для бургера (яйцо, горчица)**, сладкий соус чили, мёд, **плавленый сыр с чеддером (молоко)**, салат айсберг, карамелизированный лук (лук, масло, сахар), помидор, маринованные овощи"
+     },
+     "alerjen": [
+      "bugday",
+      "susam",
+      "sut",
+      "yumurta",
+      "hardal",
+      "kereviz"
+     ],
+     "iz": [
+      "soya",
+      "balik",
+      "yerfistigi",
+      "findik",
+      "ceviz",
+      "camfistigi"
+     ],
+     "uyari": []
+    },
+    {
+     "id": "cocuk-menusu",
+     "ad": {
+      "tr": "Çocuk Menüsü",
+      "en": "Kids Menu",
+      "ru": "Детское меню"
+     },
+     "metin": {
+      "tr": "Çıtır tavuk burger, cheddarlı eritme peyniri, turşu, patates kızartması ve meyve suyu",
+      "en": "Crispy chicken burger, processed cheese with cheddar, pickles, French fries and fruit juice",
+      "ru": "Бургер с хрустящей курицей, плавленый сыр с чеддером, маринованные овощи, картофель фри и фруктовый сок"
+     },
+     "fiyat": 320,
+     "gorsel": "cocuk-menusu",
+     "icindekiler": {
+      "tr": "**Susamlı burger ekmeği (buğday, gluten, susam)**, **pane çıtır tavuk (buğday, gluten, kereviz)**, **cheddarlı eritme peyniri (süt)**, turşu, meyve suyu",
+      "en": "**Sesame burger bun (wheat, gluten, sesame)**, **crispy breaded chicken (wheat, gluten, celery)**, **processed cheese with cheddar (milk)**, pickles, fruit juice",
+      "ru": "**Булочка для бургера с кунжутом (пшеница, глютен, кунжут)**, **хрустящая курица в панировке (пшеница, глютен, сельдерей)**, **плавленый сыр с чеддером (молоко)**, маринованные овощи, фруктовый сок"
+     },
+     "alerjen": [
+      "bugday",
+      "susam",
+      "sut",
+      "yumurta",
+      "hardal",
+      "kereviz"
+     ],
+     "iz": [
+      "soya",
+      "camfistigi"
+     ],
+     "uyari": []
+    }
+   ],
+   "icerikNot": {
+    "tr": "Baharatlı patates kızartması, ketçap ve mayonez (yumurta, hardal) ile servis edilir. Alerjenlere yanında gelenler dahildir.",
+    "en": "Served with seasoned French fries, ketchup and mayonnaise (egg, mustard). The allergens listed include these sides.",
+    "ru": "Подаётся с картофелем фри со специями, кетчупом и майонезом (яйцо, горчица). Аллергены гарнира и соусов уже включены."
+   }
+  },
+  {
+   "id": "bowl",
+   "ad": {
+    "tr": "Bowl",
+    "en": "Bowls",
+    "ru": "Боулы"
+   },
+   "aciklama": {
+    "tr": "Tek tabakta doyurucu öğün.",
+    "en": "A full meal on one plate.",
+    "ru": "Сытное блюдо в одной тарелке."
+   },
+   "sosEkle": false,
+   "urunler": [
+    {
+     "sevilen": true,
+     "id": "asian-bowl",
+     "ad": {
+      "tr": "Asian Bowl",
+      "en": "Asian Bowl",
+      "ru": "Азиатский боул"
+     },
+     "metin": {
+      "tr": "Asian soslu çıtır tavuk, basmati pilavı, coleslaw, marul, salatalık, pancar",
+      "en": "Crispy chicken in Asian sauce, basmati rice, coleslaw, lettuce, cucumber, beetroot",
+      "ru": "Хрустящая курица в азиатском соусе, рис басмати, коулслоу, салат, огурец, свёкла"
+     },
+     "fiyat": 370,
+     "gorsel": "asian-bowl",
+     "icindekiler": {
+      "tr": "**Pane çıtır tavuk (buğday, gluten, kereviz)**, **Asian sos (susam)**: acı tatlı biber sosu, salça, susam, çörek otu; basmati pilavı (yağ, tuz, **tavuk bulyon (kereviz)**), iceberg marul, **coleslaw (yumurta, süt, hardal)**, salatalık, pancar",
+      "en": "**Crispy breaded chicken (wheat, gluten, celery)**, **Asian sauce (sesame)**: sweet chilli sauce, tomato paste, sesame, nigella seeds; basmati rice pilaf (oil, salt, **chicken bouillon (celery)**), iceberg lettuce, **coleslaw (egg, milk, mustard)**, cucumber, beetroot",
+      "ru": "**Хрустящая курица в панировке (пшеница, глютен, сельдерей)**, **азиатский соус (кунжут)**: сладкий соус чили, томатная паста, кунжут, семена чернушки; плов из риса басмати (масло, соль, **куриный бульон (порошок) (сельдерей)**), салат айсберг, **коулслоу (яйцо, молоко, горчица)**, огурец, свёкла"
+     },
+     "alerjen": [
+      "bugday",
+      "susam",
+      "sut",
+      "yumurta",
+      "hardal",
+      "kereviz"
+     ],
+     "iz": [
+      "soya",
+      "yerfistigi",
+      "findik",
+      "ceviz",
+      "antepfistigi",
+      "badem"
+     ],
+     "uyari": []
+    },
+    {
+     "id": "roti-bowl",
+     "ad": {
+      "tr": "Roti Bowl",
+      "en": "Roti Bowl",
+      "ru": "Роти боул"
+     },
+     "metin": {
+      "tr": "Çevirme tavuk, basmati pilavı, coleslaw, marul, salatalık, pancar",
+      "en": "Rotisserie chicken, basmati rice, coleslaw, lettuce, cucumber, beetroot",
+      "ru": "Курица гриль, рис басмати, коулслоу, салат, огурец, свёкла"
+     },
+     "fiyat": 360,
+     "gorsel": "roti-bowl",
+     "icindekiler": {
+      "tr": "Didiklenmiş çevirme tavuk (tuz, yağ, tatlı toz biber), basmati pilavı (yağ, tuz, **tavuk bulyon (kereviz)**), iceberg marul, **coleslaw (yumurta, süt, hardal)**, salatalık, pancar",
+      "en": "Pulled rotisserie chicken (salt, oil, sweet ground red pepper), basmati rice pilaf (oil, salt, **chicken bouillon (celery)**), iceberg lettuce, **coleslaw (egg, milk, mustard)**, cucumber, beetroot",
+      "ru": "Рваная курица гриль (соль, масло, сладкий молотый красный перец), плов из риса басмати (масло, соль, **куриный бульон (порошок) (сельдерей)**), салат айсберг, **коулслоу (яйцо, молоко, горчица)**, огурец, свёкла"
+     },
+     "alerjen": [
+      "sut",
+      "yumurta",
+      "hardal",
+      "kereviz"
+     ],
+     "iz": [
+      "gluten",
+      "susam",
+      "soya",
+      "findik",
+      "antepfistigi",
+      "badem"
+     ],
+     "uyari": []
+    },
+    {
+     "id": "kremali-mantarli-bowl",
+     "ad": {
+      "tr": "Kremalı Mantarlı Bowl",
+      "en": "Creamy Mushroom Bowl",
+      "ru": "Боул с грибами в кремовом соусе"
+     },
+     "metin": {
+      "tr": "Mantar soslu tavuk, basmati pilavı, coleslaw, marul, salatalık, pancar",
+      "en": "Chicken in mushroom sauce, basmati rice, coleslaw, lettuce, cucumber, beetroot",
+      "ru": "Курица в грибном соусе, рис басмати, коулслоу, салат, огурец, свёкла"
+     },
+     "fiyat": 350,
+     "gorsel": "kremali-mantarli-bowl",
+     "icindekiler": {
+      "tr": "Kemiksiz tavuk but, mantar, **krem sos (süt, soya)**, basmati pilavı (yağ, tuz, **tavuk bulyon (kereviz)**), iceberg marul, **coleslaw (yumurta, süt, hardal)**, salatalık, pancar",
+      "en": "Boneless chicken thigh, mushrooms, **cooking cream sauce (milk, soya)**, basmati rice pilaf (oil, salt, **chicken bouillon (celery)**), iceberg lettuce, **coleslaw (egg, milk, mustard)**, cucumber, beetroot",
+      "ru": "Куриное бедро без кости, грибы, **кулинарный кремовый соус (молоко, соя)**, плов из риса басмати (масло, соль, **куриный бульон (порошок) (сельдерей)**), салат айсберг, **коулслоу (яйцо, молоко, горчица)**, огурец, свёкла"
+     },
+     "alerjen": [
+      "sut",
+      "yumurta",
+      "hardal",
+      "kereviz",
+      "soya"
+     ],
+     "iz": [
+      "gluten",
+      "susam",
+      "findik",
+      "antepfistigi",
+      "badem"
+     ],
+     "uyari": []
+    },
+    {
+     "id": "korili-bowl",
+     "ad": {
+      "tr": "Körili Bowl",
+      "en": "Curry Bowl",
+      "ru": "Боул карри"
+     },
+     "metin": {
+      "tr": "Köri soslu tavuk, basmati pilavı, coleslaw, marul, salatalık, pancar",
+      "en": "Chicken in curry sauce, basmati rice, coleslaw, lettuce, cucumber, beetroot",
+      "ru": "Курица в соусе карри, рис басмати, коулслоу, салат, огурец, свёкла"
+     },
+     "fiyat": 350,
+     "gorsel": "korili-bowl",
+     "icindekiler": {
+      "tr": "Kemiksiz tavuk but, **krem sos (süt, soya)**, köri baharatı, basmati pilavı (yağ, tuz, **tavuk bulyon (kereviz)**), iceberg marul, **coleslaw (yumurta, süt, hardal)**, salatalık, pancar",
+      "en": "Boneless chicken thigh, **cooking cream sauce (milk, soya)**, curry powder, basmati rice pilaf (oil, salt, **chicken bouillon (celery)**), iceberg lettuce, **coleslaw (egg, milk, mustard)**, cucumber, beetroot",
+      "ru": "Куриное бедро без кости, **кулинарный кремовый соус (молоко, соя)**, приправа карри, плов из риса басмати (масло, соль, **куриный бульон (порошок) (сельдерей)**), салат айсберг, **коулслоу (яйцо, молоко, горчица)**, огурец, свёкла"
+     },
+     "alerjen": [
+      "sut",
+      "yumurta",
+      "hardal",
+      "kereviz",
+      "soya"
+     ],
+     "iz": [
+      "gluten",
+      "susam",
+      "findik",
+      "antepfistigi",
+      "badem"
+     ],
+     "uyari": [
+      {
+       "tr": "Köri baharatı: hardal veya kereviz alerjiniz varsa ekibimize sorun.",
+       "en": "Curry powder: if you are allergic to mustard or celery, please ask our team.",
+       "ru": "Приправа карри: если у вас аллергия на горчицу или сельдерей, спросите нас."
+      }
+     ]
+    },
+    {
+     "id": "sezar-bowl",
+     "ad": {
+      "tr": "Sezar Bowl",
+      "en": "Caesar Bowl",
+      "ru": "Боул «Цезарь»"
+     },
+     "metin": {
+      "tr": "Çıtır tavuk, Sezar sos, marul, pancar, havuç, domates, salatalık",
+      "en": "Crispy chicken, Caesar sauce, lettuce, beetroot, carrot, tomato, cucumber",
+      "ru": "Хрустящая курица, соус «Цезарь», салат, свёкла, морковь, помидор, огурец"
+     },
+     "fiyat": 350,
+     "gorsel": "sezar-bowl",
+     "icindekiler": {
+      "tr": "**Pane çıtır tavuk (buğday, gluten, kereviz)**, **Sezar sos (yumurta, hardal, sülfit)**, iceberg marul, pancar, havuç, domates, salatalık",
+      "en": "**Crispy breaded chicken (wheat, gluten, celery)**, **Caesar sauce (egg, mustard, sulphites)**, iceberg lettuce, beetroot, carrot, tomato, cucumber",
+      "ru": "**Хрустящая курица в панировке (пшеница, глютен, сельдерей)**, **соус «Цезарь» (яйцо, горчица, сульфиты)**, салат айсберг, свёкла, морковь, помидор, огурец"
+     },
+     "alerjen": [
+      "bugday",
+      "yumurta",
+      "hardal",
+      "kereviz",
+      "sulfit"
+     ],
+     "iz": [
+      "sut"
+     ],
+     "uyari": []
+    },
+    {
+     "id": "vegan-bowl",
+     "ad": {
+      "tr": "Vegan Bowl",
+      "en": "Vegan Bowl",
+      "ru": "Веганский боул"
+     },
+     "metin": {
+      "tr": "Avokado, marul, pancar, havuç, domates, salatalık, mısır, zeytin, zeytinyağı, limon",
+      "en": "Avocado, lettuce, beetroot, carrot, tomato, cucumber, sweetcorn, olives, olive oil, lemon",
+      "ru": "Авокадо, салат, свёкла, морковь, помидор, огурец, кукуруза, оливки, оливковое масло, лимон"
+     },
+     "fiyat": 370,
+     "gorsel": "vegan-bowl",
+     "icindekiler": {
+      "tr": "Avokado, iceberg marul, pancar, havuç, domates, salatalık, mısır, dilim zeytin, zeytinyağı, limon",
+      "en": "Avocado, iceberg lettuce, beetroot, carrot, tomato, cucumber, sweetcorn, sliced olives, olive oil, lemon",
+      "ru": "Авокадо, салат айсберг, свёкла, морковь, помидор, огурец, кукуруза, нарезанные оливки, оливковое масло, лимон"
+     },
+     "alerjen": [],
+     "iz": [],
+     "uyari": []
+    }
+   ],
+   "icerikNot": {
+    "tr": "Coleslaw ve pilav bulunan ürünlerde alerjenlere bunlar da dahildir.",
+    "en": "Where a bowl contains coleslaw and rice, their allergens are included.",
+    "ru": "Если в боуле есть коулслоу и рис, их аллергены уже включены."
+   }
+  },
+  {
+   "id": "menuler",
+   "ad": {
+    "tr": "Menüler",
+    "en": "Meal Deals",
+    "ru": "Комбо-меню"
+   },
+   "aciklama": {
+    "tr": "Hepsi 150 g patates kızartması ve Coca-Cola ile.",
+    "en": "All come with 150 g French fries and Coca-Cola.",
+    "ru": "Все комбо с картофелем фри 150 г и Coca-Cola."
+   },
+   "sosEkle": true,
+   "urunler": [
+    {
+     "id": "burger-menu",
+     "ad": {
+      "tr": "Burger Menü",
+      "en": "Burger Meal",
+      "ru": "Комбо с бургером"
+     },
+     "metin": {
+      "tr": "Dilediğiniz burger",
+      "en": "Any burger",
+      "ru": "Любой бургер"
+     },
+     "fiyat": 390,
+     "gorsel": "burger-menu",
+     "alerjen": [
+      "bugday",
+      "susam",
+      "sut",
+      "yumurta",
+      "hardal",
+      "kereviz"
+     ],
+     "iz": [
+      "soya",
+      "balik",
+      "yerfistigi",
+      "findik",
+      "ceviz",
+      "camfistigi"
+     ],
+     "uyari": [],
+     "secmeli": true
+    },
+    {
+     "id": "burger-mix",
+     "ad": {
+      "tr": "Burger Mix Menü",
+      "en": "Burger Mix Meal",
+      "ru": "Комбо Burger Mix"
+     },
+     "metin": {
+      "tr": "Dilediğiniz burger ve 2 adet tenders",
+      "en": "Any burger and 2 tenders",
+      "ru": "Любой бургер и 2 тендерс"
+     },
+     "fiyat": 450,
+     "gorsel": "burger-mix",
+     "alerjen": [
+      "bugday",
+      "susam",
+      "sut",
+      "yumurta",
+      "hardal",
+      "kereviz"
+     ],
+     "iz": [
+      "soya",
+      "balik",
+      "yerfistigi",
+      "findik",
+      "ceviz",
+      "camfistigi"
+     ],
+     "uyari": [],
+     "secmeli": true
+    },
+    {
+     "id": "wrap-menu",
+     "ad": {
+      "tr": "Wrap Menü",
+      "en": "Wrap Meal",
+      "ru": "Комбо с роллом"
+     },
+     "metin": {
+      "tr": "Dilediğiniz wrap",
+      "en": "Any wrap",
+      "ru": "Любой ролл"
+     },
+     "fiyat": 390,
+     "gorsel": "wrap-menu",
+     "alerjen": [
+      "bugday",
+      "sut",
+      "yumurta",
+      "hardal",
+      "kereviz",
+      "sulfit"
+     ],
+     "iz": [
+      "susam",
+      "soya",
+      "camfistigi"
+     ],
+     "uyari": [],
+     "secmeli": true
+    },
+    {
+     "id": "sandvic-2li",
+     "ad": {
+      "tr": "2'li Sandviç Menü",
+      "en": "2 Sandwich Meal",
+      "ru": "Комбо 2 сэндвича"
+     },
+     "metin": {
+      "tr": "Dilediğiniz 2 sandviç",
+      "en": "Any 2 sandwiches",
+      "ru": "Любые 2 сэндвича"
+     },
+     "fiyat": 390,
+     "gorsel": "sandvic-2li",
+     "alerjen": [
+      "bugday",
+      "susam",
+      "yumurta",
+      "hardal",
+      "kereviz",
+      "sulfit"
+     ],
+     "iz": [
+      "sut",
+      "soya",
+      "yerfistigi",
+      "findik",
+      "ceviz",
+      "camfistigi"
+     ],
+     "uyari": [],
+     "secmeli": true
+    },
+    {
+     "id": "kova-menu",
+     "ad": {
+      "tr": "Kova Menü",
+      "en": "Bucket Meal",
+      "ru": "Комбо-ведро"
+     },
+     "metin": {
+      "tr": "Tenders ve dilediğiniz 2 sos",
+      "en": "Tenders and 2 sauces of your choice",
+      "ru": "Тендерс и 2 соуса на выбор"
+     },
+     "fiyat": null,
+     "gorsel": "kova-menu",
+     "secenek": [
+      {
+       "ad": {
+        "tr": "6'lı",
+        "en": "6 pcs",
+        "ru": "6 шт."
+       },
+       "fiyat": 590
+      },
+      {
+       "ad": {
+        "tr": "8'li",
+        "en": "8 pcs",
+        "ru": "8 шт."
+       },
+       "fiyat": 790
+      }
+     ],
+     "alerjen": [
+      "bugday",
+      "kereviz"
+     ],
+     "iz": [
+      "susam",
+      "hardal",
+      "soya",
+      "camfistigi"
+     ],
+     "uyari": [],
+     "secmeli": true
+    }
+   ],
+   "icerikNot": {
+    "tr": "Burger, wrap, sandviç ve tenders menülerindeki ürünler aşağıdaki listelerdekiyle aynıdır. Yanında baharatlı patates kızartması ve Coca-Cola gelir; seçtiğiniz sosların alerjenleri eklenir.",
+    "en": "The burgers, wraps, sandwiches and tenders in our meal deals are the same as those listed below. They come with seasoned French fries and Coca-Cola. The allergens of the sauces you choose are in addition.",
+    "ru": "Бургеры, роллы, сэндвичи и тендерс в комбо-меню те же, что в списках ниже. К ним подаются картофель фри со специями и Coca-Cola. Аллергены выбранных соусов добавляются."
+   }
+  },
+  {
+   "id": "tenders",
+   "ad": {
+    "tr": "Tenders",
+    "en": "Tenders",
+    "ru": "Тендерс"
+   },
+   "aciklama": {
+    "tr": "Çıtır pane ile kaplanmış tavuk, patates kızartması ile servis edilir.",
+    "en": "Chicken in a crispy coating, served with French fries.",
+    "ru": "Курица в хрустящей панировке, подаётся с картофелем фри."
+   },
+   "sosEkle": true,
+   "urunler": [
+    {
+     "id": "tenders-2li",
+     "ad": {
+      "tr": "2'li Tenders",
+      "en": "2 Tenders",
+      "ru": "Тендерс, 2 шт."
+     },
+     "metin": {
+      "tr": "2 adet çıtır tavuk, seçeceğiniz 2 sos",
+      "en": "2 pieces of crispy chicken, 2 sauces of your choice",
+      "ru": "2 кусочка хрустящей курицы, 2 соуса на выбор"
+     },
+     "fiyat": 310,
+     "gorsel": "tenders-2li",
+     "icindekiler": {
+      "tr": "**Pane çıtır tavuk (buğday, gluten, kereviz)**, baharatlı patates kızartması",
+      "en": "**Crispy breaded chicken (wheat, gluten, celery)**, seasoned French fries",
+      "ru": "**Хрустящая курица в панировке (пшеница, глютен, сельдерей)**, картофель фри со специями"
+     },
+     "alerjen": [
+      "bugday",
+      "kereviz"
+     ],
+     "iz": [
+      "susam",
+      "hardal",
+      "soya",
+      "camfistigi"
+     ],
+     "uyari": []
+    },
+    {
+     "acili": true,
+     "id": "tenders-acili-2li",
+     "ad": {
+      "tr": "Acılı 2'li Tenders",
+      "en": "2 Spicy Tenders",
+      "ru": "Острые тендерс, 2 шт."
+     },
+     "metin": {
+      "tr": "2 adet acı soslu çıtır tavuk, seçeceğiniz 2 sos",
+      "en": "2 pieces of crispy chicken in hot sauce, 2 sauces of your choice",
+      "ru": "2 кусочка хрустящей курицы в остром соусе, 2 соуса на выбор"
+     },
+     "fiyat": 330,
+     "gorsel": "tenders-acili-2li",
+     "icindekiler": {
+      "tr": "**Pane çıtır tavuk (buğday, gluten, kereviz)**, sriracha, baharatlı patates kızartması",
+      "en": "**Crispy breaded chicken (wheat, gluten, celery)**, sriracha, seasoned French fries",
+      "ru": "**Хрустящая курица в панировке (пшеница, глютен, сельдерей)**, шрирача, картофель фри со специями"
+     },
+     "alerjen": [
+      "bugday",
+      "kereviz"
+     ],
+     "iz": [
+      "susam",
+      "hardal",
+      "soya",
+      "camfistigi"
+     ],
+     "uyari": []
+    },
+    {
+     "sevilen": true,
+     "id": "tenders-4lu",
+     "ad": {
+      "tr": "4'lü Tenders",
+      "en": "4 Tenders",
+      "ru": "Тендерс, 4 шт."
+     },
+     "metin": {
+      "tr": "4 adet çıtır tavuk, seçeceğiniz 2 sos",
+      "en": "4 pieces of crispy chicken, 2 sauces of your choice",
+      "ru": "4 кусочка хрустящей курицы, 2 соуса на выбор"
+     },
+     "fiyat": 450,
+     "gorsel": "tenders-4lu",
+     "icindekiler": {
+      "tr": "**Pane çıtır tavuk (buğday, gluten, kereviz)**, baharatlı patates kızartması",
+      "en": "**Crispy breaded chicken (wheat, gluten, celery)**, seasoned French fries",
+      "ru": "**Хрустящая курица в панировке (пшеница, глютен, сельдерей)**, картофель фри со специями"
+     },
+     "alerjen": [
+      "bugday",
+      "kereviz"
+     ],
+     "iz": [
+      "susam",
+      "hardal",
+      "soya",
+      "camfistigi"
+     ],
+     "uyari": []
+    },
+    {
+     "acili": true,
+     "id": "tenders-acili-4lu",
+     "ad": {
+      "tr": "Acılı 4'lü Tenders",
+      "en": "4 Spicy Tenders",
+      "ru": "Острые тендерс, 4 шт."
+     },
+     "metin": {
+      "tr": "4 adet acı soslu çıtır tavuk, seçeceğiniz 2 sos",
+      "en": "4 pieces of crispy chicken in hot sauce, 2 sauces of your choice",
+      "ru": "4 кусочка хрустящей курицы в остром соусе, 2 соуса на выбор"
+     },
+     "fiyat": 480,
+     "gorsel": "tenders-acili-4lu",
+     "icindekiler": {
+      "tr": "**Pane çıtır tavuk (buğday, gluten, kereviz)**, sriracha, baharatlı patates kızartması",
+      "en": "**Crispy breaded chicken (wheat, gluten, celery)**, sriracha, seasoned French fries",
+      "ru": "**Хрустящая курица в панировке (пшеница, глютен, сельдерей)**, шрирача, картофель фри со специями"
+     },
+     "alerjen": [
+      "bugday",
+      "kereviz"
+     ],
+     "iz": [
+      "susam",
+      "hardal",
+      "soya",
+      "camfistigi"
+     ],
+     "uyari": []
+    },
+    {
+     "id": "tenders-tekli",
+     "ad": {
+      "tr": "Tekli Tenders",
+      "en": "Single Tender",
+      "ru": "Тендерс, 1 шт."
+     },
+     "metin": {
+      "tr": "1 adet çıtır tavuk ve seçeceğiniz 1 sos",
+      "en": "1 piece of crispy chicken and 1 sauce of your choice",
+      "ru": "1 кусочек хрустящей курицы и 1 соус на выбор"
+     },
+     "fiyat": 160,
+     "gorsel": "tenders-tekli",
+     "icindekiler": {
+      "tr": "**Pane çıtır tavuk (buğday, gluten, kereviz)**, baharatlı patates kızartması",
+      "en": "**Crispy breaded chicken (wheat, gluten, celery)**, seasoned French fries",
+      "ru": "**Хрустящая курица в панировке (пшеница, глютен, сельдерей)**, картофель фри со специями"
+     },
+     "alerjen": [
+      "bugday",
+      "kereviz"
+     ],
+     "iz": [
+      "susam",
+      "hardal",
+      "soya",
+      "camfistigi"
+     ],
+     "uyari": []
+    }
+   ],
+   "icerikNot": {
+    "tr": "Hepsi baharatlı patates kızartması ile servis edilir. 2'li ve 4'lü tenders ile 2 sos, tekli tenders ile 1 sos seçersiniz; seçtiğiniz sosların alerjenleri aşağıdakilere eklenir.",
+    "en": "All are served with seasoned French fries. You choose 2 sauces with 2 or 4 tenders and 1 sauce with a single tender. The allergens of your sauces are in addition to those listed below.",
+    "ru": "Все блюда подаются с картофелем фри со специями. К 2 или 4 тендерс вы выбираете 2 соуса, к 1 тендерс 1 соус. Аллергены выбранных соусов добавляются к указанным ниже."
+   }
+  },
+  {
+   "id": "wrap",
+   "ad": {
+    "tr": "Wrap",
+    "en": "Wraps",
+    "ru": "Роллы"
+   },
+   "aciklama": {
+    "tr": "İçinde cheddarlı eritme peyniri, Sezar sos, marul, turşu, mısır ve ketçap var. Patates kızartması ile servis edilir.",
+    "en": "Filled with processed cheese with cheddar, Caesar sauce, lettuce, pickles, sweetcorn and ketchup. Served with French fries.",
+    "ru": "Внутри плавленый сыр с чеддером, соус «Цезарь», салат, маринованные овощи, кукуруза и кетчуп. Подаётся с картофелем фри."
+   },
+   "sosEkle": false,
+   "urunler": [
+    {
+     "sevilen": true,
+     "id": "citir-wrap",
+     "ad": {
+      "tr": "Çıtır Wrap",
+      "en": "Crispy Wrap",
+      "ru": "Хрустящий ролл"
+     },
+     "metin": {
+      "tr": "Pane çıtır tavuk",
+      "en": "Crispy breaded chicken",
+      "ru": "Хрустящая курица в панировке"
+     },
+     "fiyat": 350,
+     "gorsel": "citir-wrap",
+     "icindekiler": {
+      "tr": "**Lavaş (buğday, gluten)**, **pane çıtır tavuk (buğday, gluten, kereviz)**, **cheddarlı eritme peyniri (süt)**, **Sezar sos (yumurta, hardal, sülfit)**, iceberg marul, turşu, mısır, ketçap",
+      "en": "**Lavash flatbread (wheat, gluten)**, **crispy breaded chicken (wheat, gluten, celery)**, **processed cheese with cheddar (milk)**, **Caesar sauce (egg, mustard, sulphites)**, iceberg lettuce, pickles, sweetcorn, ketchup",
+      "ru": "**Лаваш (пшеница, глютен)**, **хрустящая курица в панировке (пшеница, глютен, сельдерей)**, **плавленый сыр с чеддером (молоко)**, **соус «Цезарь» (яйцо, горчица, сульфиты)**, салат айсберг, маринованные овощи, кукуруза, кетчуп"
+     },
+     "alerjen": [
+      "bugday",
+      "sut",
+      "yumurta",
+      "hardal",
+      "kereviz",
+      "sulfit"
+     ],
+     "iz": [
+      "susam",
+      "soya",
+      "camfistigi"
+     ],
+     "uyari": []
+    },
+    {
+     "acili": true,
+     "id": "acili-citir-wrap",
+     "ad": {
+      "tr": "Acılı Çıtır Wrap",
+      "en": "Spicy Crispy Wrap",
+      "ru": "Острый хрустящий ролл"
+     },
+     "metin": {
+      "tr": "Pane çıtır tavuk ve acı sos",
+      "en": "Crispy breaded chicken and hot sauce",
+      "ru": "Хрустящая курица в панировке и острый соус"
+     },
+     "fiyat": 370,
+     "gorsel": "acili-citir-wrap",
+     "icindekiler": {
+      "tr": "**Lavaş (buğday, gluten)**, **pane çıtır tavuk (buğday, gluten, kereviz)**, sriracha, **cheddarlı eritme peyniri (süt)**, **Sezar sos (yumurta, hardal, sülfit)**, iceberg marul, turşu, mısır, ketçap",
+      "en": "**Lavash flatbread (wheat, gluten)**, **crispy breaded chicken (wheat, gluten, celery)**, sriracha, **processed cheese with cheddar (milk)**, **Caesar sauce (egg, mustard, sulphites)**, iceberg lettuce, pickles, sweetcorn, ketchup",
+      "ru": "**Лаваш (пшеница, глютен)**, **хрустящая курица в панировке (пшеница, глютен, сельдерей)**, шрирача, **плавленый сыр с чеддером (молоко)**, **соус «Цезарь» (яйцо, горчица, сульфиты)**, салат айсберг, маринованные овощи, кукуруза, кетчуп"
+     },
+     "alerjen": [
+      "bugday",
+      "sut",
+      "yumurta",
+      "hardal",
+      "kereviz",
+      "sulfit"
+     ],
+     "iz": [
+      "susam",
+      "soya",
+      "camfistigi"
+     ],
+     "uyari": []
+    },
+    {
+     "id": "roti-wrap",
+     "ad": {
+      "tr": "Roti Wrap",
+      "en": "Roti Wrap",
+      "ru": "Роти ролл"
+     },
+     "metin": {
+      "tr": "Çevirme tavuk",
+      "en": "Rotisserie chicken",
+      "ru": "Курица гриль"
+     },
+     "fiyat": 375,
+     "gorsel": "roti-wrap",
+     "icindekiler": {
+      "tr": "**Lavaş (buğday, gluten)**, rotisserie tavuk (tuz, yağ, tatlı toz biber), **cheddarlı eritme peyniri (süt)**, **Sezar sos (yumurta, hardal, sülfit)**, iceberg marul, turşu, mısır, ketçap",
+      "en": "**Lavash flatbread (wheat, gluten)**, rotisserie chicken (salt, oil, sweet ground red pepper), **processed cheese with cheddar (milk)**, **Caesar sauce (egg, mustard, sulphites)**, iceberg lettuce, pickles, sweetcorn, ketchup",
+      "ru": "**Лаваш (пшеница, глютен)**, курица гриль на вертеле (соль, масло, сладкий молотый красный перец), **плавленый сыр с чеддером (молоко)**, **соус «Цезарь» (яйцо, горчица, сульфиты)**, салат айсберг, маринованные овощи, кукуруза, кетчуп"
+     },
+     "alerjen": [
+      "bugday",
+      "sut",
+      "yumurta",
+      "hardal",
+      "sulfit"
+     ],
+     "iz": [
+      "susam",
+      "soya",
+      "camfistigi"
+     ],
+     "uyari": []
+    },
+    {
+     "acili": true,
+     "id": "acili-roti-wrap",
+     "ad": {
+      "tr": "Acılı Roti Wrap",
+      "en": "Spicy Roti Wrap",
+      "ru": "Острый Роти ролл"
+     },
+     "metin": {
+      "tr": "Çevirme tavuk ve acı sos",
+      "en": "Rotisserie chicken and hot sauce",
+      "ru": "Курица гриль и острый соус"
+     },
+     "fiyat": 395,
+     "gorsel": "acili-roti-wrap",
+     "icindekiler": {
+      "tr": "**Lavaş (buğday, gluten)**, rotisserie tavuk (tuz, yağ, tatlı toz biber), sriracha, **cheddarlı eritme peyniri (süt)**, **Sezar sos (yumurta, hardal, sülfit)**, iceberg marul, turşu, mısır, ketçap",
+      "en": "**Lavash flatbread (wheat, gluten)**, rotisserie chicken (salt, oil, sweet ground red pepper), sriracha, **processed cheese with cheddar (milk)**, **Caesar sauce (egg, mustard, sulphites)**, iceberg lettuce, pickles, sweetcorn, ketchup",
+      "ru": "**Лаваш (пшеница, глютен)**, курица гриль на вертеле (соль, масло, сладкий молотый красный перец), шрирача, **плавленый сыр с чеддером (молоко)**, **соус «Цезарь» (яйцо, горчица, сульфиты)**, салат айсберг, маринованные овощи, кукуруза, кетчуп"
+     },
+     "alerjen": [
+      "bugday",
+      "sut",
+      "yumurta",
+      "hardal",
+      "sulfit"
+     ],
+     "iz": [
+      "susam",
+      "soya",
+      "camfistigi"
+     ],
+     "uyari": []
+    }
+   ],
+   "icerikNot": {
+    "tr": "Yanında baharatlı patates kızartması ile servis edilir. Alerjenlere patates dahildir.",
+    "en": "Served with seasoned French fries. The allergens listed include the fries.",
+    "ru": "Подаётся с картофелем фри со специями. Аллергены картофеля уже включены."
+   }
+  },
+  {
+   "id": "trio",
+   "ad": {
+    "tr": "Trio",
+    "en": "Trio",
+    "ru": "Трио"
+   },
+   "aciklama": {
+    "tr": "230 g soslu tavuk, 200 g kremalı makarna ve 150 g mevsim salatası aynı tabakta.",
+    "en": "230 g chicken in sauce, 200 g creamy pasta and 150 g seasonal salad on one plate.",
+    "ru": "230 г курицы в соусе, 200 г пасты в кремовом соусе и 150 г сезонного салата на одной тарелке."
+   },
+   "sosEkle": false,
+   "urunler": [
+    {
+     "id": "korili-trio",
+     "ad": {
+      "tr": "Körili Trio",
+      "en": "Curry Trio",
+      "ru": "Трио карри"
+     },
+     "metin": {
+      "tr": "Köri soslu tavuk",
+      "en": "Chicken in curry sauce",
+      "ru": "Курица в соусе карри"
+     },
+     "fiyat": 350,
+     "gorsel": "korili-trio",
+     "icindekiler": {
+      "tr": "Kemiksiz tavuk but, **krem sos (süt, soya)**, köri baharatı, **makarna (buğday, gluten)**, **krem sos (süt, soya)**, köri baharatı, mevsim salatası (marul, pancar, havuç, domates, salatalık, soğan, nar ekşisi, limon)",
+      "en": "Boneless chicken thigh, **cooking cream sauce (milk, soya)**, curry powder, **pasta (wheat, gluten)**, **cooking cream sauce (milk, soya)**, curry powder, seasonal salad (lettuce, beetroot, carrot, tomato, cucumber, onion, pomegranate molasses, lemon)",
+      "ru": "Куриное бедро без кости, **кулинарный кремовый соус (молоко, соя)**, приправа карри, **паста (макароны) (пшеница, глютен)**, **кулинарный кремовый соус (молоко, соя)**, приправа карри, сезонный салат (салат латук, свёкла, морковь, помидор, огурец, лук, гранатовый соус наршараб, лимон)"
+     },
+     "alerjen": [
+      "bugday",
+      "sut",
+      "soya"
+     ],
+     "iz": [],
+     "uyari": [
+      {
+       "tr": "Köri baharatı: hardal veya kereviz alerjiniz varsa ekibimize sorun.",
+       "en": "Curry powder: if you are allergic to mustard or celery, please ask our team.",
+       "ru": "Приправа карри: если у вас аллергия на горчицу или сельдерей, спросите нас."
+      }
+     ]
+    },
+    {
+     "acili": true,
+     "sevilen": true,
+     "id": "srirachali-trio",
+     "ad": {
+      "tr": "Srirachalı Trio",
+      "en": "Sriracha Trio",
+      "ru": "Трио шрирача"
+     },
+     "metin": {
+      "tr": "Sriracha soslu, acılı tavuk",
+      "en": "Spicy chicken in sriracha sauce",
+      "ru": "Острая курица в соусе шрирача"
+     },
+     "fiyat": 350,
+     "gorsel": "srirachali-trio",
+     "icindekiler": {
+      "tr": "Kemiksiz tavuk but, sriracha, **makarna (buğday, gluten)**, **krem sos (süt, soya)**, köri baharatı, mevsim salatası (marul, pancar, havuç, domates, salatalık, soğan, nar ekşisi, limon)",
+      "en": "Boneless chicken thigh, sriracha, **pasta (wheat, gluten)**, **cooking cream sauce (milk, soya)**, curry powder, seasonal salad (lettuce, beetroot, carrot, tomato, cucumber, onion, pomegranate molasses, lemon)",
+      "ru": "Куриное бедро без кости, шрирача, **паста (макароны) (пшеница, глютен)**, **кулинарный кремовый соус (молоко, соя)**, приправа карри, сезонный салат (салат латук, свёкла, морковь, помидор, огурец, лук, гранатовый соус наршараб, лимон)"
+     },
+     "alerjen": [
+      "bugday",
+      "sut",
+      "soya"
+     ],
+     "iz": [],
+     "uyari": [
+      {
+       "tr": "Köri baharatı: hardal veya kereviz alerjiniz varsa ekibimize sorun.",
+       "en": "Curry powder: if you are allergic to mustard or celery, please ask our team.",
+       "ru": "Приправа карри: если у вас аллергия на горчицу или сельдерей, спросите нас."
+      }
+     ]
+    },
+    {
+     "id": "balli-hardalli-trio",
+     "ad": {
+      "tr": "Ballı Hardallı Trio",
+      "en": "Honey Mustard Trio",
+      "ru": "Медово-горчичное трио"
+     },
+     "metin": {
+      "tr": "Ballı hardal soslu tavuk",
+      "en": "Chicken in honey mustard sauce",
+      "ru": "Курица в медово-горчичном соусе"
+     },
+     "fiyat": 350,
+     "gorsel": "balli-hardalli-trio",
+     "icindekiler": {
+      "tr": "Kemiksiz tavuk but, **ballı hardal sos (hardal, yumurta, sülfit)**, **makarna (buğday, gluten)**, **krem sos (süt, soya)**, köri baharatı, mevsim salatası (marul, pancar, havuç, domates, salatalık, soğan, nar ekşisi, limon)",
+      "en": "Boneless chicken thigh, **honey mustard sauce (mustard, egg, sulphites)**, **pasta (wheat, gluten)**, **cooking cream sauce (milk, soya)**, curry powder, seasonal salad (lettuce, beetroot, carrot, tomato, cucumber, onion, pomegranate molasses, lemon)",
+      "ru": "Куриное бедро без кости, **медово-горчичный соус (горчица, яйцо, сульфиты)**, **паста (макароны) (пшеница, глютен)**, **кулинарный кремовый соус (молоко, соя)**, приправа карри, сезонный салат (салат латук, свёкла, морковь, помидор, огурец, лук, гранатовый соус наршараб, лимон)"
+     },
+     "alerjen": [
+      "bugday",
+      "sut",
+      "yumurta",
+      "hardal",
+      "soya",
+      "sulfit"
+     ],
+     "iz": [
+      "kereviz",
+      "balik"
+     ],
+     "uyari": [
+      {
+       "tr": "Köri baharatı: hardal veya kereviz alerjiniz varsa ekibimize sorun.",
+       "en": "Curry powder: if you are allergic to mustard or celery, please ask our team.",
+       "ru": "Приправа карри: если у вас аллергия на горчицу или сельдерей, спросите нас."
+      }
+     ]
+    },
+    {
+     "acili": true,
+     "id": "acili-balli-trio",
+     "ad": {
+      "tr": "Acılı Ballı Trio",
+      "en": "Hot Honey Trio",
+      "ru": "Остро-медовое трио"
+     },
+     "metin": {
+      "tr": "Sweet chili soslu tavuk",
+      "en": "Chicken in sweet chilli sauce",
+      "ru": "Курица в сладком соусе чили"
+     },
+     "fiyat": 350,
+     "gorsel": "acili-balli-trio",
+     "icindekiler": {
+      "tr": "Kemiksiz tavuk but, acı tatlı biber sosu, **makarna (buğday, gluten)**, **krem sos (süt, soya)**, köri baharatı, mevsim salatası (marul, pancar, havuç, domates, salatalık, soğan, nar ekşisi, limon)",
+      "en": "Boneless chicken thigh, sweet chilli sauce, **pasta (wheat, gluten)**, **cooking cream sauce (milk, soya)**, curry powder, seasonal salad (lettuce, beetroot, carrot, tomato, cucumber, onion, pomegranate molasses, lemon)",
+      "ru": "Куриное бедро без кости, сладкий соус чили, **паста (макароны) (пшеница, глютен)**, **кулинарный кремовый соус (молоко, соя)**, приправа карри, сезонный салат (салат латук, свёкла, морковь, помидор, огурец, лук, гранатовый соус наршараб, лимон)"
+     },
+     "alerjen": [
+      "bugday",
+      "sut",
+      "soya"
+     ],
+     "iz": [
+      "hardal",
+      "kereviz",
+      "yerfistigi",
+      "findik",
+      "ceviz"
+     ],
+     "uyari": [
+      {
+       "tr": "Köri baharatı: hardal veya kereviz alerjiniz varsa ekibimize sorun.",
+       "en": "Curry powder: if you are allergic to mustard or celery, please ask our team.",
+       "ru": "Приправа карри: если у вас аллергия на горчицу или сельдерей, спросите нас."
+      }
+     ]
+    },
+    {
+     "id": "kekikli-trio",
+     "ad": {
+      "tr": "Kekikli Trio",
+      "en": "Thyme Trio",
+      "ru": "Трио с тимьяном"
+     },
+     "metin": {
+      "tr": "Kekik soslu tavuk",
+      "en": "Chicken in thyme sauce",
+      "ru": "Курица в соусе с тимьяном"
+     },
+     "fiyat": 350,
+     "gorsel": "kekikli-trio",
+     "icindekiler": {
+      "tr": "Kemiksiz tavuk but, **krem sos (süt, soya)**, kekik, **makarna (buğday, gluten)**, **krem sos (süt, soya)**, köri baharatı, mevsim salatası (marul, pancar, havuç, domates, salatalık, soğan, nar ekşisi, limon)",
+      "en": "Boneless chicken thigh, **cooking cream sauce (milk, soya)**, thyme, **pasta (wheat, gluten)**, **cooking cream sauce (milk, soya)**, curry powder, seasonal salad (lettuce, beetroot, carrot, tomato, cucumber, onion, pomegranate molasses, lemon)",
+      "ru": "Куриное бедро без кости, **кулинарный кремовый соус (молоко, соя)**, тимьян, **паста (макароны) (пшеница, глютен)**, **кулинарный кремовый соус (молоко, соя)**, приправа карри, сезонный салат (салат латук, свёкла, морковь, помидор, огурец, лук, гранатовый соус наршараб, лимон)"
+     },
+     "alerjen": [
+      "bugday",
+      "sut",
+      "soya"
+     ],
+     "iz": [],
+     "uyari": [
+      {
+       "tr": "Köri baharatı: hardal veya kereviz alerjiniz varsa ekibimize sorun.",
+       "en": "Curry powder: if you are allergic to mustard or celery, please ask our team.",
+       "ru": "Приправа карри: если у вас аллергия на горчицу или сельдерей, спросите нас."
+      }
+     ]
+    },
+    {
+     "id": "kremali-mantarli-trio",
+     "ad": {
+      "tr": "Kremalı Mantarlı Trio",
+      "en": "Creamy Mushroom Trio",
+      "ru": "Трио с грибами в кремовом соусе"
+     },
+     "metin": {
+      "tr": "Mantar soslu tavuk",
+      "en": "Chicken in mushroom sauce",
+      "ru": "Курица в грибном соусе"
+     },
+     "fiyat": 350,
+     "gorsel": "kremali-mantarli-trio",
+     "icindekiler": {
+      "tr": "Kemiksiz tavuk but, mantar, **krem sos (süt, soya)**, **tavuk bulyon (kereviz)**, **makarna (buğday, gluten)**, **krem sos (süt, soya)**, köri baharatı, mevsim salatası (marul, pancar, havuç, domates, salatalık, soğan, nar ekşisi, limon)",
+      "en": "Boneless chicken thigh, mushrooms, **cooking cream sauce (milk, soya)**, **chicken bouillon (celery)**, **pasta (wheat, gluten)**, **cooking cream sauce (milk, soya)**, curry powder, seasonal salad (lettuce, beetroot, carrot, tomato, cucumber, onion, pomegranate molasses, lemon)",
+      "ru": "Куриное бедро без кости, грибы, **кулинарный кремовый соус (молоко, соя)**, **куриный бульон (порошок) (сельдерей)**, **паста (макароны) (пшеница, глютен)**, **кулинарный кремовый соус (молоко, соя)**, приправа карри, сезонный салат (салат латук, свёкла, морковь, помидор, огурец, лук, гранатовый соус наршараб, лимон)"
+     },
+     "alerjen": [
+      "bugday",
+      "sut",
+      "kereviz",
+      "soya"
+     ],
+     "iz": [
+      "susam",
+      "yumurta",
+      "hardal",
+      "findik",
+      "antepfistigi",
+      "badem"
+     ],
+     "uyari": [
+      {
+       "tr": "Köri baharatı: hardal veya kereviz alerjiniz varsa ekibimize sorun.",
+       "en": "Curry powder: if you are allergic to mustard or celery, please ask our team.",
+       "ru": "Приправа карри: если у вас аллергия на горчицу или сельдерей, спросите нас."
+      }
+     ]
+    },
+    {
+     "id": "barbekulu-trio",
+     "ad": {
+      "tr": "Barbekülü Trio",
+      "en": "Barbecue Trio",
+      "ru": "Трио барбекю"
+     },
+     "metin": {
+      "tr": "Barbekü soslu tavuk",
+      "en": "Chicken in barbecue sauce",
+      "ru": "Курица в соусе барбекю"
+     },
+     "fiyat": 350,
+     "gorsel": "barbekulu-trio",
+     "icindekiler": {
+      "tr": "Kemiksiz tavuk but, barbekü sos, **makarna (buğday, gluten)**, **krem sos (süt, soya)**, köri baharatı, mevsim salatası (marul, pancar, havuç, domates, salatalık, soğan, nar ekşisi, limon)",
+      "en": "Boneless chicken thigh, barbecue sauce, **pasta (wheat, gluten)**, **cooking cream sauce (milk, soya)**, curry powder, seasonal salad (lettuce, beetroot, carrot, tomato, cucumber, onion, pomegranate molasses, lemon)",
+      "ru": "Куриное бедро без кости, соус барбекю, **паста (макароны) (пшеница, глютен)**, **кулинарный кремовый соус (молоко, соя)**, приправа карри, сезонный салат (салат латук, свёкла, морковь, помидор, огурец, лук, гранатовый соус наршараб, лимон)"
+     },
+     "alerjen": [
+      "bugday",
+      "sut",
+      "soya"
+     ],
+     "iz": [
+      "yumurta",
+      "hardal"
+     ],
+     "uyari": [
+      {
+       "tr": "Köri baharatı: hardal veya kereviz alerjiniz varsa ekibimize sorun.",
+       "en": "Curry powder: if you are allergic to mustard or celery, please ask our team.",
+       "ru": "Приправа карри: если у вас аллергия на горчицу или сельдерей, спросите нас."
+      }
+     ]
+    }
+   ],
+   "icerikNot": {
+    "tr": "230 g kemiksiz tavuk but, 200 g kremalı makarna ve 150 g mevsim salatası ile servis edilir. Alerjenlere hepsi dahildir.",
+    "en": "Served with 230 g boneless chicken thigh, 200 g creamy pasta and 150 g seasonal salad. The allergens listed include all of these.",
+    "ru": "Состоит из 230 г куриного бедра без кости, 200 г пасты в кремовом соусе и 150 г сезонного салата. Аллергены указаны для всего блюда."
+   }
+  },
+  {
+   "id": "sandvic",
+   "ad": {
+    "tr": "Sandviç",
+    "en": "Sandwiches",
+    "ru": "Сэндвичи"
+   },
+   "aciklama": {
+    "tr": "Hepsinde çıtır tavuk, marul ve turşu var. Patates kızartması ve 2 sosla gelir.",
+    "en": "All with crispy chicken, lettuce and pickles. Served with French fries and 2 sauces.",
+    "ru": "Во всех хрустящая курица, салат и маринованные овощи. С картофелем фри и 2 соусами."
+   },
+   "sosEkle": true,
+   "urunler": [
+    {
+     "id": "sezar-sandvic",
+     "ad": {
+      "tr": "Sezar Sandviç",
+      "en": "Caesar Sandwich",
+      "ru": "Сэндвич «Цезарь»"
+     },
+     "metin": {
+      "tr": "Sezar soslu",
+      "en": "With Caesar sauce",
+      "ru": "С соусом «Цезарь»"
+     },
+     "fiyat": 290,
+     "gorsel": "sezar-sandvic",
+     "icindekiler": {
+      "tr": "**Sandviç ekmeği (buğday, gluten, susam)**, **pane çıtır tavuk (buğday, gluten, kereviz)**, **Sezar sos (yumurta, hardal, sülfit)**, marul, turşu, baharatlı patates kızartması",
+      "en": "**Sandwich bread (wheat, gluten, sesame)**, **crispy breaded chicken (wheat, gluten, celery)**, **Caesar sauce (egg, mustard, sulphites)**, lettuce, pickles, seasoned French fries",
+      "ru": "**Булочка для сэндвича (пшеница, глютен, кунжут)**, **хрустящая курица в панировке (пшеница, глютен, сельдерей)**, **соус «Цезарь» (яйцо, горчица, сульфиты)**, салат латук, маринованные овощи, картофель фри со специями"
+     },
+     "alerjen": [
+      "bugday",
+      "susam",
+      "yumurta",
+      "hardal",
+      "kereviz",
+      "sulfit"
+     ],
+     "iz": [
+      "sut",
+      "soya",
+      "camfistigi"
+     ],
+     "uyari": []
+    },
+    {
+     "acili": true,
+     "id": "acili-balli-sandvic",
+     "ad": {
+      "tr": "Acılı Ballı Sandviç",
+      "en": "Hot Honey Sandwich",
+      "ru": "Остро-медовый сэндвич"
+     },
+     "metin": {
+      "tr": "Sweet chili ve bal ile",
+      "en": "With sweet chilli and honey",
+      "ru": "Со сладким чили и мёдом"
+     },
+     "fiyat": 290,
+     "gorsel": "acili-balli-sandvic",
+     "icindekiler": {
+      "tr": "**Sandviç ekmeği (buğday, gluten, susam)**, **pane çıtır tavuk (buğday, gluten, kereviz)**, acı tatlı biber sosu, bal, marul, turşu, baharatlı patates kızartması",
+      "en": "**Sandwich bread (wheat, gluten, sesame)**, **crispy breaded chicken (wheat, gluten, celery)**, sweet chilli sauce, honey, lettuce, pickles, seasoned French fries",
+      "ru": "**Булочка для сэндвича (пшеница, глютен, кунжут)**, **хрустящая курица в панировке (пшеница, глютен, сельдерей)**, сладкий соус чили, мёд, салат латук, маринованные овощи, картофель фри со специями"
+     },
+     "alerjen": [
+      "bugday",
+      "susam",
+      "kereviz"
+     ],
+     "iz": [
+      "sut",
+      "hardal",
+      "soya",
+      "yerfistigi",
+      "findik",
+      "ceviz",
+      "camfistigi"
+     ],
+     "uyari": []
+    },
+    {
+     "id": "barbekulu-sandvic",
+     "ad": {
+      "tr": "Barbekülü Sandviç",
+      "en": "Barbecue Sandwich",
+      "ru": "Сэндвич барбекю"
+     },
+     "metin": {
+      "tr": "Barbekü soslu",
+      "en": "With barbecue sauce",
+      "ru": "С соусом барбекю"
+     },
+     "fiyat": 290,
+     "gorsel": "barbekulu-sandvic",
+     "icindekiler": {
+      "tr": "**Sandviç ekmeği (buğday, gluten, susam)**, **pane çıtır tavuk (buğday, gluten, kereviz)**, barbekü sos, marul, turşu, baharatlı patates kızartması",
+      "en": "**Sandwich bread (wheat, gluten, sesame)**, **crispy breaded chicken (wheat, gluten, celery)**, barbecue sauce, lettuce, pickles, seasoned French fries",
+      "ru": "**Булочка для сэндвича (пшеница, глютен, кунжут)**, **хрустящая курица в панировке (пшеница, глютен, сельдерей)**, соус барбекю, салат латук, маринованные овощи, картофель фри со специями"
+     },
+     "alerjen": [
+      "bugday",
+      "susam",
+      "kereviz"
+     ],
+     "iz": [
+      "yumurta",
+      "hardal",
+      "soya",
+      "camfistigi"
+     ],
+     "uyari": []
+    },
+    {
+     "id": "sandvic-2li",
+     "ad": {
+      "tr": "2'li Sandviç Menü",
+      "en": "2 Sandwich Meal",
+      "ru": "Комбо 2 сэндвича"
+     },
+     "metin": {
+      "tr": "Dilediğiniz 2 sandviç, 150 g patates kızartması ve Coca-Cola",
+      "en": "Any 2 sandwiches, 150 g French fries and Coca-Cola",
+      "ru": "Любые 2 сэндвича, картофель фри 150 г и Coca-Cola"
+     },
+     "fiyat": 390,
+     "gorsel": "sandvic-2li",
+     "alerjen": [
+      "bugday",
+      "susam",
+      "yumurta",
+      "hardal",
+      "kereviz",
+      "sulfit"
+     ],
+     "iz": [
+      "sut",
+      "soya",
+      "yerfistigi",
+      "findik",
+      "ceviz",
+      "camfistigi"
+     ],
+     "uyari": [],
+     "secmeli": true
+    }
+   ],
+   "icerikNot": {
+    "tr": "Hepsinde 1 adet tenders, marul ve turşu bulunur. Baharatlı patates kızartması ve 2 sos ile servis edilir; seçtiğiniz sosların alerjenleri aşağıdakilere eklenir.",
+    "en": "Each contains 1 tender, lettuce and pickles, and is served with seasoned French fries and 2 sauces. The allergens of your sauces are in addition to those listed below.",
+    "ru": "В каждом сэндвиче 1 тендерс, салат латук и маринованные овощи. Подаётся с картофелем фри со специями и 2 соусами. Аллергены выбранных соусов добавляются к указанным ниже."
+   }
+  },
+  {
+   "id": "yan-urunler",
+   "ad": {
+    "tr": "Yan ürünler",
+    "en": "Sides",
+    "ru": "Гарниры и закуски"
+   },
+   "aciklama": {
+    "tr": "Paylaşmak veya tabağınıza eklemek için.",
+    "en": "To share or to add to your plate.",
+    "ru": "Чтобы разделить или дополнить блюдо."
+   },
+   "sosEkle": false,
+   "urunler": [
+    {
+     "id": "patates",
+     "ad": {
+      "tr": "Patates Kızartması",
+      "en": "French Fries",
+      "ru": "Картофель фри"
+     },
+     "metin": {
+      "tr": "Baharatlı",
+      "en": "Seasoned",
+      "ru": "Со специями"
+     },
+     "fiyat": 100,
+     "gorsel": "patates",
+     "icindekiler": {
+      "tr": "Patates, bitkisel yağ (palm), tuz, baharat karışımı (sarımsak, tuz, tatlı ve acı toz biber, soğan, zerdeçal, kimyon, karabiber, domates tozu)",
+      "en": "Potatoes, vegetable oil (palm), salt, spice mix (garlic, salt, sweet and hot ground red pepper, onion, turmeric, cumin, black pepper, tomato powder)",
+      "ru": "Картофель, растительное масло (пальмовое), соль, смесь специй (чеснок, соль, сладкий и острый молотый красный перец, лук, куркума, кумин, чёрный перец, томатный порошок)"
+     },
+     "alerjen": [],
+     "iz": [
+      "gluten",
+      "susam",
+      "hardal",
+      "soya",
+      "camfistigi"
+     ],
+     "uyari": []
+    },
+    {
+     "id": "pilav",
+     "ad": {
+      "tr": "Pilav",
+      "en": "Rice Pilaf",
+      "ru": "Рис"
+     },
+     "metin": {
+      "tr": "Basmati pirinci",
+      "en": "Basmati rice",
+      "ru": "Рис басмати"
+     },
+     "fiyat": 125,
+     "gorsel": "pilav",
+     "icindekiler": {
+      "tr": "Basmati pirinci, yağ, tuz, **tavuk bulyon (kereviz)**",
+      "en": "Basmati rice, oil, salt, **chicken bouillon (celery)**",
+      "ru": "Рис басмати, масло, соль, **куриный бульон (порошок) (сельдерей)**"
+     },
+     "alerjen": [
+      "kereviz"
+     ],
+     "iz": [
+      "gluten",
+      "susam",
+      "sut",
+      "yumurta",
+      "hardal",
+      "soya",
+      "findik",
+      "antepfistigi",
+      "badem"
+     ],
+     "uyari": []
+    },
+    {
+     "id": "salata",
+     "ad": {
+      "tr": "Salata",
+      "en": "Salad",
+      "ru": "Салат"
+     },
+     "metin": {
+      "tr": "Marul, pancar, havuç, nar ekşisi, limon",
+      "en": "Lettuce, beetroot, carrot, pomegranate molasses, lemon",
+      "ru": "Салат, свёкла, морковь, гранатовый соус, лимон"
+     },
+     "fiyat": 100,
+     "gorsel": "salata",
+     "icindekiler": {
+      "tr": "Marul, pancar, havuç, nar ekşisi, limon",
+      "en": "Lettuce, beetroot, carrot, pomegranate molasses, lemon",
+      "ru": "Салат латук, свёкла, морковь, гранатовый соус наршараб, лимон"
+     },
+     "alerjen": [],
+     "iz": [],
+     "uyari": []
+    },
+    {
+     "id": "tursu",
+     "ad": {
+      "tr": "Turşu Tabağı",
+      "en": "Pickle Plate",
+      "ru": "Тарелка солений"
+     },
+     "metin": {
+      "tr": "Karışık turşu",
+      "en": "Mixed pickles",
+      "ru": "Ассорти маринованных овощей"
+     },
+     "fiyat": 100,
+     "gorsel": "tursu",
+     "icindekiler": {
+      "tr": "Sebze, su, tuz, asitlik düzenleyici (limon tuzu)",
+      "en": "Vegetables, water, salt, acidity regulator (citric acid)",
+      "ru": "Овощи, вода, соль, регулятор кислотности (лимонная кислота)"
+     },
+     "alerjen": [],
+     "iz": [],
+     "uyari": []
+    },
+    {
+     "id": "salatalik-salatasi",
+     "ad": {
+      "tr": "Salatalık Salatası",
+      "en": "Cucumber Salad",
+      "ru": "Салат из огурцов"
+     },
+     "metin": {
+      "tr": "Salatalık, süzme yoğurt, soğan",
+      "en": "Cucumber, strained yoghurt, onion",
+      "ru": "Огурец, густой йогурт, лук"
+     },
+     "fiyat": 100,
+     "gorsel": "salatalik-salatasi",
+     "icindekiler": {
+      "tr": "Salatalık, **süzme yoğurt (süt)**, soğan, tuz, şeker",
+      "en": "Cucumber, **strained yoghurt (milk)**, onion, salt, sugar",
+      "ru": "Огурец, **густой процеженный йогурт (молоко)**, лук, соль, сахар"
+     },
+     "alerjen": [
+      "sut"
+     ],
+     "iz": [],
+     "uyari": []
+    },
+    {
+     "id": "coleslaw",
+     "ad": {
+      "tr": "Coleslaw",
+      "en": "Coleslaw",
+      "ru": "Коулслоу"
+     },
+     "metin": {
+      "tr": "Beyaz lahana, havuç, mayonez, süzme yoğurt",
+      "en": "White cabbage, carrot, mayonnaise, strained yoghurt",
+      "ru": "Белокочанная капуста, морковь, майонез, густой йогурт"
+     },
+     "fiyat": 100,
+     "gorsel": "coleslaw",
+     "icindekiler": {
+      "tr": "Beyaz lahana, havuç, **mayonez (yumurta, hardal)**, **süzme yoğurt (süt)**, şeker, tuz",
+      "en": "White cabbage, carrot, **mayonnaise (egg, mustard)**, **strained yoghurt (milk)**, sugar, salt",
+      "ru": "Белокочанная капуста, морковь, **майонез (яйцо, горчица)**, **густой процеженный йогурт (молоко)**, сахар, соль"
+     },
+     "alerjen": [
+      "sut",
+      "yumurta",
+      "hardal"
+     ],
+     "iz": [],
+     "uyari": []
+    }
+   ]
+  },
+  {
+   "id": "soslar",
+   "ad": {
+    "tr": "Soslar",
+    "en": "Sauces",
+    "ru": "Соусы"
+   },
+   "aciklama": {
+    "tr": "Her biri 50 ₺",
+    "en": "50 ₺ each",
+    "ru": "50 ₺ каждый"
+   },
+   "sosEkle": false,
+   "urunler": [
+    {
+     "id": "s-sos-balli-hardal",
+     "ad": {
+      "tr": "Ballı Hardal",
+      "en": "Honey Mustard",
+      "ru": "Медово-горчичный"
+     },
+     "metin": {
+      "tr": "",
+      "en": "",
+      "ru": ""
+     },
+     "fiyat": 50,
+     "gorsel": "sos-balli-hardal",
+     "icindekiler": {
+      "tr": "Bal, **hardal**, **mayonez (yumurta, hardal)**, **taneli hardal (hardal, sülfit)**",
+      "en": "Honey, **mustard**, **mayonnaise (egg, mustard)**, **wholegrain mustard (mustard, sulphites)**",
+      "ru": "Мёд, **горчица**, **майонез (яйцо, горчица)**, **зернистая горчица (горчица, сульфиты)**"
+     },
+     "alerjen": [
+      "yumurta",
+      "hardal",
+      "sulfit"
+     ],
+     "iz": [
+      "gluten",
+      "sut",
+      "kereviz",
+      "balik"
+     ],
+     "uyari": []
+    },
+    {
+     "id": "s-sos-sarimsakli-mayonez",
+     "ad": {
+      "tr": "Sarımsaklı Mayonez",
+      "en": "Garlic Mayonnaise",
+      "ru": "Чесночный майонез"
+     },
+     "metin": {
+      "tr": "",
+      "en": "",
+      "ru": ""
+     },
+     "fiyat": 50,
+     "gorsel": "sos-sarimsakli-mayonez",
+     "icindekiler": {
+      "tr": "**Mayonez (yumurta, hardal)**, sarımsak",
+      "en": "**Mayonnaise (egg, mustard)**, garlic",
+      "ru": "**Майонез (яйцо, горчица)**, чеснок"
+     },
+     "alerjen": [
+      "yumurta",
+      "hardal"
+     ],
+     "iz": [
+      "sut"
+     ],
+     "uyari": []
+    },
+    {
+     "id": "s-sos-barbeku",
+     "ad": {
+      "tr": "Barbekü",
+      "en": "Barbecue",
+      "ru": "Барбекю"
+     },
+     "metin": {
+      "tr": "",
+      "en": "",
+      "ru": ""
+     },
+     "fiyat": 50,
+     "gorsel": "sos-barbeku",
+     "icindekiler": {
+      "tr": "Su, şeker, domates salçası, glukoz şurubu, modifiye mısır nişastası, sirke, tuz, tütsü aroması, maya ekstraktı, renklendirici (karamel), soğan tozu, koruyucu (potasyum sorbat, sodyum benzoat), sarımsak tozu, kıvam artırıcı (ksantan gam), limon suyu",
+      "en": "Water, sugar, tomato paste, glucose syrup, modified maize starch, vinegar, salt, smoke flavouring, yeast extract, colour (caramel), onion powder, preservative (potassium sorbate, sodium benzoate), garlic powder, thickener (xanthan gum), lemon juice",
+      "ru": "Вода, сахар, томатная паста, глюкозный сироп, модифицированный кукурузный крахмал, уксус, соль, ароматизатор дыма, дрожжевой экстракт, краситель (карамель), луковый порошок, консервант (сорбат калия, бензоат натрия), чесночный порошок, загуститель (ксантановая камедь), лимонный сок"
+     },
+     "alerjen": [],
+     "iz": [
+      "yumurta",
+      "hardal"
+     ],
+     "uyari": []
+    },
+    {
+     "id": "s-sos-mantarli",
+     "ad": {
+      "tr": "Bird Mantarlı",
+      "en": "Bird Mushroom",
+      "ru": "Bird грибной"
+     },
+     "metin": {
+      "tr": "",
+      "en": "",
+      "ru": ""
+     },
+     "fiyat": 50,
+     "gorsel": "sos-mantarli",
+     "icindekiler": {
+      "tr": "Mantar, **krem sos (süt, soya)**, **tavuk bulyon (kereviz)**",
+      "en": "Mushrooms, **cooking cream sauce (milk, soya)**, **chicken bouillon (celery)**",
+      "ru": "Грибы, **кулинарный кремовый соус (молоко, соя)**, **куриный бульон (порошок) (сельдерей)**"
+     },
+     "alerjen": [
+      "sut",
+      "kereviz",
+      "soya"
+     ],
+     "iz": [
+      "gluten",
+      "susam",
+      "yumurta",
+      "hardal",
+      "findik",
+      "antepfistigi",
+      "badem"
+     ],
+     "uyari": []
+    },
+    {
+     "acili": true,
+     "id": "s-sos-dragon",
+     "ad": {
+      "tr": "Dragon",
+      "en": "Dragon",
+      "ru": "Dragon"
+     },
+     "metin": {
+      "tr": "",
+      "en": "",
+      "ru": ""
+     },
+     "fiyat": 50,
+     "gorsel": "sos-dragon",
+     "icindekiler": {
+      "tr": "Salça, sweet chili sos, **hardal**, **mayonez (yumurta, hardal)**, paprika, soğan, sarımsak tozu",
+      "en": "Tomato paste, sweet chilli sauce, **mustard**, **mayonnaise (egg, mustard)**, paprika, onion, garlic powder",
+      "ru": "Томатная паста, сладкий соус чили, **горчица**, **майонез (яйцо, горчица)**, паприка, лук, чесночный порошок"
+     },
+     "alerjen": [
+      "yumurta",
+      "hardal"
+     ],
+     "iz": [
+      "gluten",
+      "sut",
+      "kereviz",
+      "balik",
+      "yerfistigi",
+      "findik",
+      "ceviz"
+     ],
+     "uyari": []
+    },
+    {
+     "acili": true,
+     "id": "s-sos-samurai",
+     "ad": {
+      "tr": "Samurai",
+      "en": "Samurai",
+      "ru": "Samurai"
+     },
+     "metin": {
+      "tr": "",
+      "en": "",
+      "ru": ""
+     },
+     "fiyat": 50,
+     "gorsel": "sos-samurai",
+     "icindekiler": {
+      "tr": "Acı tatlı biber sosu (sweet chili)",
+      "en": "Sweet chilli sauce (sweet chilli)",
+      "ru": "Сладкий соус чили (сладкий чили)"
+     },
+     "alerjen": [],
+     "iz": [
+      "sut",
+      "hardal",
+      "kereviz",
+      "yerfistigi",
+      "findik",
+      "ceviz"
+     ],
+     "uyari": []
+    },
+    {
+     "acili": true,
+     "id": "s-sos-aci",
+     "ad": {
+      "tr": "Acı Sos",
+      "en": "Hot Sauce",
+      "ru": "Острый соус"
+     },
+     "metin": {
+      "tr": "",
+      "en": "",
+      "ru": ""
+     },
+     "fiyat": 50,
+     "gorsel": "sos-aci",
+     "icindekiler": {
+      "tr": "Acı biber, sarımsak, şeker, tuz, su, asitlik düzenleyici (asetik asit), koruyucu (potasyum sorbat), stabilizör (ksantan gam)",
+      "en": "Chilli, garlic, sugar, salt, water, acidity regulator (acetic acid), preservative (potassium sorbate), stabiliser (xanthan gum)",
+      "ru": "Острый перец, чеснок, сахар, соль, вода, регулятор кислотности (уксусная кислота), консервант (сорбат калия), стабилизатор (ксантановая камедь)"
+     },
+     "alerjen": [],
+     "iz": [],
+     "uyari": []
+    },
+    {
+     "id": "s-sos-coleslaw",
+     "ad": {
+      "tr": "Coleslaw",
+      "en": "Coleslaw",
+      "ru": "Коулслоу"
+     },
+     "metin": {
+      "tr": "",
+      "en": "",
+      "ru": ""
+     },
+     "fiyat": 50,
+     "gorsel": "sos-coleslaw",
+     "icindekiler": {
+      "tr": "Beyaz lahana, havuç, **mayonez (yumurta, hardal)**, **süzme yoğurt (süt)**, şeker, tuz",
+      "en": "White cabbage, carrot, **mayonnaise (egg, mustard)**, **strained yoghurt (milk)**, sugar, salt",
+      "ru": "Белокочанная капуста, морковь, **майонез (яйцо, горчица)**, **густой процеженный йогурт (молоко)**, сахар, соль"
+     },
+     "alerjen": [
+      "sut",
+      "yumurta",
+      "hardal"
+     ],
+     "iz": [],
+     "uyari": []
+    }
+   ]
+  },
+  {
+   "id": "icecekler",
+   "ad": {
+    "tr": "İçecekler",
+    "en": "Drinks",
+    "ru": "Напитки"
+   },
+   "aciklama": {
+    "tr": "Soğuk servis edilir.",
+    "en": "Served cold.",
+    "ru": "Подаются холодными."
+   },
+   "sosEkle": false,
+   "urunler": [
+    {
+     "id": "ic-coca-cola",
+     "ad": {
+      "tr": "Coca-Cola",
+      "en": "Coca-Cola",
+      "ru": "Coca-Cola"
+     },
+     "metin": {
+      "tr": "330 ml",
+      "en": "330 ml",
+      "ru": "330 мл"
+     },
+     "fiyat": 90,
+     "gorsel": "ic-coca-cola",
+     "alerjen": [],
+     "iz": [],
+     "uyari": [],
+     "paketli": true
+    },
+    {
+     "id": "ic-kola-zero",
+     "ad": {
+      "tr": "Coca-Cola Zero",
+      "en": "Coca-Cola Zero",
+      "ru": "Coca-Cola Zero"
+     },
+     "metin": {
+      "tr": "330 ml",
+      "en": "330 ml",
+      "ru": "330 мл"
+     },
+     "fiyat": 90,
+     "gorsel": "ic-kola-zero",
+     "alerjen": [],
+     "iz": [],
+     "uyari": [],
+     "paketli": true
+    },
+    {
+     "id": "ic-fanta",
+     "ad": {
+      "tr": "Fanta",
+      "en": "Fanta",
+      "ru": "Fanta"
+     },
+     "metin": {
+      "tr": "330 ml",
+      "en": "330 ml",
+      "ru": "330 мл"
+     },
+     "fiyat": 90,
+     "gorsel": "ic-fanta",
+     "alerjen": [],
+     "iz": [],
+     "uyari": [],
+     "paketli": true
+    },
+    {
+     "id": "ic-sprite",
+     "ad": {
+      "tr": "Sprite",
+      "en": "Sprite",
+      "ru": "Sprite"
+     },
+     "metin": {
+      "tr": "330 ml",
+      "en": "330 ml",
+      "ru": "330 мл"
+     },
+     "fiyat": 90,
+     "gorsel": "ic-sprite",
+     "alerjen": [],
+     "iz": [],
+     "uyari": [],
+     "paketli": true
+    },
+    {
+     "id": "ic-fusetea-limon",
+     "ad": {
+      "tr": "Fuse Tea Limon",
+      "en": "Fuse Tea Lemon",
+      "ru": "Fuse Tea лимон"
+     },
+     "metin": {
+      "tr": "330 ml",
+      "en": "330 ml",
+      "ru": "330 мл"
+     },
+     "fiyat": 90,
+     "gorsel": "ic-fusetea-limon",
+     "alerjen": [],
+     "iz": [],
+     "uyari": [],
+     "paketli": true
+    },
+    {
+     "id": "ic-fusetea-seftali",
+     "ad": {
+      "tr": "Fuse Tea Şeftali",
+      "en": "Fuse Tea Peach",
+      "ru": "Fuse Tea персик"
+     },
+     "metin": {
+      "tr": "330 ml",
+      "en": "330 ml",
+      "ru": "330 мл"
+     },
+     "fiyat": 90,
+     "gorsel": "ic-fusetea-seftali",
+     "alerjen": [],
+     "iz": [],
+     "uyari": [],
+     "paketli": true
+    },
+    {
+     "id": "ic-fusetea-mango",
+     "ad": {
+      "tr": "Fuse Tea Mango",
+      "en": "Fuse Tea Mango",
+      "ru": "Fuse Tea манго"
+     },
+     "metin": {
+      "tr": "330 ml",
+      "en": "330 ml",
+      "ru": "330 мл"
+     },
+     "fiyat": 90,
+     "gorsel": "ic-fusetea-mango",
+     "alerjen": [],
+     "iz": [],
+     "uyari": [],
+     "paketli": true
+    },
+    {
+     "id": "ic-ayran",
+     "ad": {
+      "tr": "Ayran",
+      "en": "Ayran",
+      "ru": "Айран"
+     },
+     "metin": {
+      "tr": "170 ml",
+      "en": "170 ml",
+      "ru": "170 мл"
+     },
+     "fiyat": 60,
+     "gorsel": "ic-ayran",
+     "icindekiler": {
+      "tr": "**Süt ürünü (yoğurt)**, su, tuz",
+      "en": "**Dairy product (yoghurt)**, water, salt",
+      "ru": "**Молочный продукт (йогурт)**, вода, соль"
+     },
+     "alerjen": [
+      "sut"
+     ],
+     "iz": [],
+     "uyari": []
+    },
+    {
+     "id": "ic-soda",
+     "ad": {
+      "tr": "Soda",
+      "en": "Sparkling Water",
+      "ru": "Газированная вода"
+     },
+     "metin": {
+      "tr": "200 ml",
+      "en": "200 ml",
+      "ru": "200 мл"
+     },
+     "fiyat": 50,
+     "gorsel": "ic-soda",
+     "alerjen": [],
+     "iz": [],
+     "uyari": [],
+     "paketli": true
+    },
+    {
+     "id": "ic-soda-karpuz",
+     "ad": {
+      "tr": "Karpuzlu Soda",
+      "en": "Watermelon Sparkling Water",
+      "ru": "Газированная вода с арбузом"
+     },
+     "metin": {
+      "tr": "200 ml",
+      "en": "200 ml",
+      "ru": "200 мл"
+     },
+     "fiyat": 50,
+     "gorsel": "ic-soda-karpuz",
+     "alerjen": [],
+     "iz": [],
+     "uyari": [],
+     "paketli": true
+    },
+    {
+     "id": "ic-soda-limon",
+     "ad": {
+      "tr": "Limonlu Soda",
+      "en": "Lemon Sparkling Water",
+      "ru": "Газированная вода с лимоном"
+     },
+     "metin": {
+      "tr": "200 ml",
+      "en": "200 ml",
+      "ru": "200 мл"
+     },
+     "fiyat": 50,
+     "gorsel": "ic-soda-limon",
+     "alerjen": [],
+     "iz": [],
+     "uyari": [],
+     "paketli": true
+    },
+    {
+     "id": "ic-su",
+     "ad": {
+      "tr": "Su",
+      "en": "Water",
+      "ru": "Вода"
+     },
+     "metin": {
+      "tr": "500 ml",
+      "en": "500 ml",
+      "ru": "500 мл"
+     },
+     "fiyat": 40,
+     "gorsel": "ic-su",
+     "alerjen": [],
+     "iz": [],
+     "uyari": [],
+     "paketli": true
+    }
+   ]
+  }
+ ],
+ "malzemeler": [
+  {
+   "ad": {
+    "tr": "Soslar",
+    "en": "Sauces",
+    "ru": "Соусы"
+   },
+   "urunler": [
+    {
+     "ad": {
+      "tr": "Ketçap",
+      "en": "Ketchup",
+      "ru": "Кетчуп"
+     },
+     "icindekiler": {
+      "tr": "Domates püresi, şeker, sirke, modifiye nişasta, tuz, elma suyu konsantresi, koruyucular (sodyum benzoat, potasyum sorbat), aroma verici (doğal baharat aroması), antioksidan (askorbik asit)",
+      "en": "Tomato purée, sugar, vinegar, modified starch, salt, apple juice concentrate, preservatives (sodium benzoate, potassium sorbate), flavouring (natural spice flavouring), antioxidant (ascorbic acid)",
+      "ru": "Томатное пюре, сахар, уксус, модифицированный крахмал, соль, концентрат яблочного сока, консерванты (бензоат натрия, сорбат калия), ароматизатор (натуральный ароматизатор специй), антиоксидант (аскорбиновая кислота)"
+     },
+     "alerjen": [],
+     "iz": [
+      "yumurta",
+      "hardal"
+     ],
+     "uyari": []
+    },
+    {
+     "ad": {
+      "tr": "Mayonez",
+      "en": "Mayonnaise",
+      "ru": "Майонез"
+     },
+     "icindekiler": {
+      "tr": "Su, ayçiçek yağı, modifiye nişasta, şeker, tuz, sirke, **pastörize yumurta sarısı**, aroma vericiler, kıvam artırıcılar (ksantan gam, guar gam), limon suyu konsantresi, koruyucular (potasyum sorbat, sodyum benzoat), **hardal**, asitlik düzenleyici (sitrik asit), antioksidanlar (tokoferolce zengin ekstrakt, kalsiyum disodyum EDTA), renklendiriciler (beta karoten, paprika ekstraktı)",
+      "en": "Water, sunflower oil, modified starch, sugar, salt, vinegar, **pasteurised egg yolk**, flavourings, thickeners (xanthan gum, guar gum), lemon juice concentrate, preservatives (potassium sorbate, sodium benzoate), **mustard**, acidity regulator (citric acid), antioxidants (tocopherol-rich extract, calcium disodium EDTA), colours (beta-carotene, paprika extract)",
+      "ru": "Вода, подсолнечное масло, модифицированный крахмал, сахар, соль, уксус, **пастеризованный яичный желток**, ароматизаторы, загустители (ксантановая камедь, гуаровая камедь), концентрат лимонного сока, консерванты (сорбат калия, бензоат натрия), **горчица**, регулятор кислотности (лимонная кислота), антиоксиданты (экстракт, богатый токоферолами, кальция динатриевая ЭДТА), красители (бета-каротин, экстракт паприки)"
+     },
+     "alerjen": [
+      "yumurta",
+      "hardal"
+     ],
+     "iz": [
+      "sut"
+     ],
+     "uyari": []
+    },
+    {
+     "ad": {
+      "tr": "Barbekü",
+      "en": "Barbecue",
+      "ru": "Барбекю"
+     },
+     "icindekiler": {
+      "tr": "Su, şeker, domates salçası, glukoz şurubu, modifiye mısır nişastası, sirke, tuz, tütsü aroması, maya ekstraktı, renklendirici (karamel), soğan tozu, koruyucu (potasyum sorbat, sodyum benzoat), sarımsak tozu, kıvam artırıcı (ksantan gam), limon suyu",
+      "en": "Water, sugar, tomato paste, glucose syrup, modified maize starch, vinegar, salt, smoke flavouring, yeast extract, colour (caramel), onion powder, preservative (potassium sorbate, sodium benzoate), garlic powder, thickener (xanthan gum), lemon juice",
+      "ru": "Вода, сахар, томатная паста, глюкозный сироп, модифицированный кукурузный крахмал, уксус, соль, ароматизатор дыма, дрожжевой экстракт, краситель (карамель), луковый порошок, консервант (сорбат калия, бензоат натрия), чесночный порошок, загуститель (ксантановая камедь), лимонный сок"
+     },
+     "alerjen": [],
+     "iz": [
+      "yumurta",
+      "hardal"
+     ],
+     "uyari": []
+    },
+    {
+     "ad": {
+      "tr": "Hardal",
+      "en": "Mustard",
+      "ru": "Горчица"
+     },
+     "icindekiler": {
+      "tr": "Su, **hardal tohumu**, şeker, tuz, sirke, modifiye nişasta, zerdeçal, asitlik düzenleyici (sitrik asit), koruyucu (potasyum sorbat), kıvam artırıcı (ksantan gam), aroma verici",
+      "en": "Water, **mustard seed**, sugar, salt, vinegar, modified starch, turmeric, acidity regulator (citric acid), preservative (potassium sorbate), thickener (xanthan gum), flavouring",
+      "ru": "Вода, **семена горчицы**, сахар, соль, уксус, модифицированный крахмал, куркума, регулятор кислотности (лимонная кислота), консервант (сорбат калия), загуститель (ксантановая камедь), ароматизатор"
+     },
+     "alerjen": [
+      "hardal"
+     ],
+     "iz": [
+      "gluten",
+      "sut",
+      "yumurta",
+      "kereviz",
+      "balik"
+     ],
+     "uyari": []
+    },
+    {
+     "ad": {
+      "tr": "Sweet Chili",
+      "en": "Sweet Chilli",
+      "ru": "Сладкий чили"
+     },
+     "icindekiler": {
+      "tr": "Acı tatlı biber sosu: su, şeker, sirke, biber salçası, modifiye nişasta, tuz, sarımsak püresi, acı pul biber, ayçiçek yağı, baharatlar, koruyucu (potasyum sorbat), asitlik düzenleyici (sitrik asit), kıvam artırıcı (ksantan gam), acı biber ekstraktı, aroma verici",
+      "en": "Sweet chilli sauce: water, sugar, vinegar, red pepper paste, modified starch, salt, garlic purée, hot chilli flakes, sunflower oil, spices, preservative (potassium sorbate), acidity regulator (citric acid), thickener (xanthan gum), chilli extract, flavouring",
+      "ru": "Сладкий соус чили: вода, сахар, уксус, паста из красного перца, модифицированный крахмал, соль, чесночное пюре, хлопья острого перца, подсолнечное масло, специи, консервант (сорбат калия), регулятор кислотности (лимонная кислота), загуститель (ксантановая камедь), экстракт острого перца, ароматизатор"
+     },
+     "alerjen": [],
+     "iz": [
+      "sut",
+      "hardal",
+      "kereviz",
+      "yerfistigi",
+      "findik",
+      "ceviz"
+     ],
+     "uyari": []
+    },
+    {
+     "ad": {
+      "tr": "Sriracha",
+      "en": "Sriracha",
+      "ru": "Шрирача"
+     },
+     "icindekiler": {
+      "tr": "Acı biber, sarımsak, şeker, tuz, su, asitlik düzenleyici (asetik asit), koruyucu (potasyum sorbat), stabilizör (ksantan gam)",
+      "en": "Chilli, garlic, sugar, salt, water, acidity regulator (acetic acid), preservative (potassium sorbate), stabiliser (xanthan gum)",
+      "ru": "Острый перец, чеснок, сахар, соль, вода, регулятор кислотности (уксусная кислота), консервант (сорбат калия), стабилизатор (ксантановая камедь)"
+     },
+     "alerjen": [],
+     "iz": [],
+     "uyari": []
+    },
+    {
+     "ad": {
+      "tr": "Ballı Hardal",
+      "en": "Honey Mustard",
+      "ru": "Медово-горчичный"
+     },
+     "icindekiler": {
+      "tr": "Bal, **hardal**, **mayonez (yumurta, hardal)**, **taneli hardal (hardal, sülfit)**",
+      "en": "Honey, **mustard**, **mayonnaise (egg, mustard)**, **wholegrain mustard (mustard, sulphites)**",
+      "ru": "Мёд, **горчица**, **майонез (яйцо, горчица)**, **зернистая горчица (горчица, сульфиты)**"
+     },
+     "alerjen": [
+      "yumurta",
+      "hardal",
+      "sulfit"
+     ],
+     "iz": [
+      "gluten",
+      "sut",
+      "kereviz",
+      "balik"
+     ],
+     "uyari": []
+    },
+    {
+     "ad": {
+      "tr": "Dragon",
+      "en": "Dragon",
+      "ru": "Dragon"
+     },
+     "icindekiler": {
+      "tr": "Salça, sweet chili sos, **hardal**, **mayonez (yumurta, hardal)**, paprika, soğan, sarımsak tozu",
+      "en": "Tomato paste, sweet chilli sauce, **mustard**, **mayonnaise (egg, mustard)**, paprika, onion, garlic powder",
+      "ru": "Томатная паста, сладкий соус чили, **горчица**, **майонез (яйцо, горчица)**, паприка, лук, чесночный порошок"
+     },
+     "alerjen": [
+      "yumurta",
+      "hardal"
+     ],
+     "iz": [
+      "gluten",
+      "sut",
+      "kereviz",
+      "balik",
+      "yerfistigi",
+      "findik",
+      "ceviz"
+     ],
+     "uyari": []
+    },
+    {
+     "ad": {
+      "tr": "Sarımsaklı Mayonez",
+      "en": "Garlic Mayonnaise",
+      "ru": "Чесночный майонез"
+     },
+     "icindekiler": {
+      "tr": "**Mayonez (yumurta, hardal)**, sarımsak",
+      "en": "**Mayonnaise (egg, mustard)**, garlic",
+      "ru": "**Майонез (яйцо, горчица)**, чеснок"
+     },
+     "alerjen": [
+      "yumurta",
+      "hardal"
+     ],
+     "iz": [
+      "sut"
+     ],
+     "uyari": []
+    },
+    {
+     "ad": {
+      "tr": "Samurai",
+      "en": "Samurai",
+      "ru": "Samurai"
+     },
+     "icindekiler": {
+      "tr": "Acı tatlı biber sosu (sweet chili)",
+      "en": "Sweet chilli sauce (sweet chilli)",
+      "ru": "Сладкий соус чили (сладкий чили)"
+     },
+     "alerjen": [],
+     "iz": [
+      "sut",
+      "hardal",
+      "kereviz",
+      "yerfistigi",
+      "findik",
+      "ceviz"
+     ],
+     "uyari": []
+    },
+    {
+     "ad": {
+      "tr": "Bird Mantarlı",
+      "en": "Bird Mushroom",
+      "ru": "Bird грибной"
+     },
+     "icindekiler": {
+      "tr": "Mantar, **krem sos (süt, soya)**, **tavuk bulyon (kereviz)**",
+      "en": "Mushrooms, **cooking cream sauce (milk, soya)**, **chicken bouillon (celery)**",
+      "ru": "Грибы, **кулинарный кремовый соус (молоко, соя)**, **куриный бульон (порошок) (сельдерей)**"
+     },
+     "alerjen": [
+      "sut",
+      "kereviz",
+      "soya"
+     ],
+     "iz": [
+      "gluten",
+      "susam",
+      "yumurta",
+      "hardal",
+      "findik",
+      "antepfistigi",
+      "badem"
+     ],
+     "uyari": []
+    }
+   ]
+  },
+  {
+   "ad": {
+    "tr": "Kullandığımız malzemeler",
+    "en": "Ingredients we use",
+    "ru": "Используемые продукты"
+   },
+   "urunler": [
+    {
+     "ad": {
+      "tr": "Çıtır tavuk",
+      "en": "Crispy chicken",
+      "ru": "Хрустящая курица"
+     },
+     "icindekiler": {
+      "tr": "Tavuk, marine sosu (su, tuz, kırmızı biber, karabiber, maltodekstrin, **kereviz**, zencefil, zerdeçal ekstraktı, monosodyum glutamat, kekik, fesleğen, kişniş, dekstroz, maya ekstraktı, sarımsak, soğan, kapsikum oleoresin, sitrik asit, ksantan gam), **buğday unu (gluten)**, mısır nişastası, patates nişastası, tuz, sarımsak, soğan, karabiber, kıvam artırıcı (ksantan gam), dekstroz, zencefil, zerdeçal, kişniş, muskat, kırmızı biber, kabartıcı (sodyum bikarbonat), bitkisel yağ (palm)",
+      "en": "Chicken, marinade (water, salt, red pepper, black pepper, maltodextrin, **celery**, ginger, turmeric extract, monosodium glutamate, thyme, basil, coriander, dextrose, yeast extract, garlic, onion, capsicum oleoresin, citric acid, xanthan gum), **wheat flour (gluten)**, maize starch, potato starch, salt, garlic, onion, black pepper, thickener (xanthan gum), dextrose, ginger, turmeric, coriander, nutmeg, red pepper, raising agent (sodium bicarbonate), vegetable oil (palm)",
+      "ru": "Курица, маринад (вода, соль, красный перец, чёрный перец, мальтодекстрин, **сельдерей**, имбирь, экстракт куркумы, глутамат натрия, тимьян, базилик, кориандр, декстроза, дрожжевой экстракт, чеснок, лук, олеорезин капсикума, лимонная кислота, ксантановая камедь), **пшеничная мука (глютен)**, кукурузный крахмал, картофельный крахмал, соль, чеснок, лук, чёрный перец, загуститель (ксантановая камедь), декстроза, имбирь, куркума, кориандр, мускатный орех (специя), красный перец, разрыхлитель (гидрокарбонат натрия), растительное масло (пальмовое)"
+     },
+     "alerjen": [
+      "bugday",
+      "kereviz"
+     ],
+     "iz": [],
+     "uyari": []
+    },
+    {
+     "ad": {
+      "tr": "Sezar sos",
+      "en": "Caesar sauce",
+      "ru": "Соус «Цезарь»"
+     },
+     "icindekiler": {
+      "tr": "**Mayonez (yumurta, hardal)**, **taneli hardal (hardal, sülfit)**, elma sirkesi",
+      "en": "**Mayonnaise (egg, mustard)**, **wholegrain mustard (mustard, sulphites)**, apple cider vinegar",
+      "ru": "**Майонез (яйцо, горчица)**, **зернистая горчица (горчица, сульфиты)**, яблочный уксус"
+     },
+     "alerjen": [
+      "yumurta",
+      "hardal",
+      "sulfit"
+     ],
+     "iz": [
+      "sut"
+     ],
+     "uyari": []
+    },
+    {
+     "ad": {
+      "tr": "Burger sosu",
+      "en": "Burger sauce",
+      "ru": "Соус для бургера"
+     },
+     "icindekiler": {
+      "tr": "Ketçap, **mayonez (yumurta, hardal)**, turşu, **hardal**",
+      "en": "Ketchup, **mayonnaise (egg, mustard)**, pickles, **mustard**",
+      "ru": "Кетчуп, **майонез (яйцо, горчица)**, маринованные овощи, **горчица**"
+     },
+     "alerjen": [
+      "yumurta",
+      "hardal"
+     ],
+     "iz": [
+      "gluten",
+      "sut",
+      "kereviz",
+      "balik"
+     ],
+     "uyari": []
+    },
+    {
+     "ad": {
+      "tr": "Acılı burger sosu",
+      "en": "Spicy burger sauce",
+      "ru": "Острый соус для бургера"
+     },
+     "icindekiler": {
+      "tr": "Ketçap, **mayonez (yumurta, hardal)**, turşu, **hardal**, sriracha",
+      "en": "Ketchup, **mayonnaise (egg, mustard)**, pickles, **mustard**, sriracha",
+      "ru": "Кетчуп, **майонез (яйцо, горчица)**, маринованные овощи, **горчица**, шрирача"
+     },
+     "alerjen": [
+      "yumurta",
+      "hardal"
+     ],
+     "iz": [
+      "gluten",
+      "sut",
+      "kereviz",
+      "balik"
+     ],
+     "uyari": []
+    },
+    {
+     "ad": {
+      "tr": "Köri sosu",
+      "en": "Curry sauce",
+      "ru": "Соус карри"
+     },
+     "icindekiler": {
+      "tr": "**Krem sos (süt, soya)**, köri baharatı (zerdeçal, kişniş, kimyon, zencefil, karabiber)",
+      "en": "**Cooking cream sauce (milk, soya)**, curry powder (turmeric, coriander, cumin, ginger, black pepper)",
+      "ru": "**Кулинарный кремовый соус (молоко, соя)**, приправа карри (куркума, кориандр, кумин, имбирь, чёрный перец)"
+     },
+     "alerjen": [
+      "sut",
+      "soya"
+     ],
+     "iz": [],
+     "uyari": [
+      {
+       "tr": "Köri baharatı: hardal veya kereviz alerjiniz varsa ekibimize sorun.",
+       "en": "Curry powder: if you are allergic to mustard or celery, please ask our team.",
+       "ru": "Приправа карри: если у вас аллергия на горчицу или сельдерей, спросите нас."
+      }
+     ]
+    },
+    {
+     "ad": {
+      "tr": "Asian sos",
+      "en": "Asian sauce",
+      "ru": "Азиатский соус"
+     },
+     "icindekiler": {
+      "tr": "Acı tatlı biber sosu, salça, **susam**, çörek otu",
+      "en": "Sweet chilli sauce, tomato paste, **sesame**, nigella seeds",
+      "ru": "Сладкий соус чили, томатная паста, **кунжут**, семена чернушки"
+     },
+     "alerjen": [
+      "susam"
+     ],
+     "iz": [
+      "sut",
+      "hardal",
+      "kereviz",
+      "yerfistigi",
+      "findik",
+      "ceviz"
+     ],
+     "uyari": []
+    },
+    {
+     "ad": {
+      "tr": "Krem sos",
+      "en": "Cooking cream sauce",
+      "ru": "Кулинарный кремовый соус"
+     },
+     "icindekiler": {
+      "tr": "Su, bitkisel yağ (palm), inülin, **süt tozu**, **süt proteini**, stabilizörler (sorbitol şurubu, mikrokristalin selüloz, selüloz gam, sodyum aljinat), emülgatörler (yağ asitlerinin mono- ve digliseritlerinin laktik asit ve diasetil tartarik asit esterleri, **soya lesitini**), asitlik düzenleyici (disodyum fosfat), tuz, aroma vericiler (**yağsız süt tozu, laktoz**), renklendirici (beta karoten)",
+      "en": "Water, vegetable oil (palm), inulin, **milk powder**, **milk protein**, stabilisers (sorbitol syrup, microcrystalline cellulose, cellulose gum, sodium alginate), emulsifiers (lactic and diacetyl tartaric acid esters of mono- and diglycerides of fatty acids, **soya lecithin**), acidity regulator (disodium phosphate), salt, flavourings (**skimmed milk powder, lactose**), colour (beta-carotene)",
+      "ru": "Вода, растительное масло (пальмовое), инулин, **сухое молоко**, **молочный белок**, стабилизаторы (сорбитовый сироп, микрокристаллическая целлюлоза, целлюлозная камедь, альгинат натрия), эмульгаторы (эфиры моно- и диглицеридов жирных кислот с молочной и диацетилвинной кислотами, **соевый лецитин**), регулятор кислотности (динатрийфосфат), соль, ароматизаторы (**сухое обезжиренное молоко, лактоза**), краситель (бета-каротин)"
+     },
+     "alerjen": [
+      "sut",
+      "soya"
+     ],
+     "iz": [],
+     "uyari": []
+    },
+    {
+     "ad": {
+      "tr": "Tavuk bulyon",
+      "en": "Chicken bouillon",
+      "ru": "Куриный бульон (порошок)"
+     },
+     "icindekiler": {
+      "tr": "İyotlu tuz, aroma artırıcılar (monosodyum glutamat, disodyum inosinat, disodyum guanilat), şeker, mısır nişastası, aroma vericiler, maltodekstrin, tavuk yağı, maya özütü, **kereviz**, zerdeçal, pırasa, soğan, defne, sirke tozu, kekik, tavuk eti",
+      "en": "Iodised salt, flavour enhancers (monosodium glutamate, disodium inosinate, disodium guanylate), sugar, maize starch, flavourings, maltodextrin, chicken fat, yeast extract, **celery**, turmeric, leek, onion, bay leaf, vinegar powder, thyme, chicken meat",
+      "ru": "Йодированная соль, усилители вкуса (глутамат натрия, инозинат натрия, гуанилат натрия), сахар, кукурузный крахмал, ароматизаторы, мальтодекстрин, куриный жир, дрожжевой экстракт, **сельдерей**, куркума, лук-порей, лук, лавровый лист, сухой уксус, тимьян, куриное мясо"
+     },
+     "alerjen": [
+      "kereviz"
+     ],
+     "iz": [
+      "gluten",
+      "susam",
+      "sut",
+      "yumurta",
+      "hardal",
+      "soya",
+      "findik",
+      "antepfistigi",
+      "badem"
+     ],
+     "uyari": []
+    },
+    {
+     "ad": {
+      "tr": "Cheddarlı eritme peyniri",
+      "en": "Processed cheese with cheddar",
+      "ru": "Плавленый сыр с чеддером"
+     },
+     "icindekiler": {
+      "tr": "**Cheddar peyniri**, **pastörize inek sütü**, **enzim modifiye cheddar peyniri**, su, emülsifiye edici tuzlar (trisodyum fosfat, trisodyum sitrat), tuz, stabilizör (karragenan), peynir mayası, peynir kültürü, koruyucu (potasyum sorbat), renklendirici (paprika ekstraktı, beta karoten)",
+      "en": "**Cheddar cheese**, **pasteurised cow's milk**, **enzyme-modified cheddar cheese**, water, emulsifying salts (trisodium phosphate, trisodium citrate), salt, stabiliser (carrageenan), rennet, cheese culture, preservative (potassium sorbate), colour (paprika extract, beta-carotene)",
+      "ru": "**Сыр чеддер**, **пастеризованное коровье молоко**, **ферментированный сыр чеддер (EMC)**, вода, эмульгирующие соли (тринатрийфосфат, тринатрийцитрат), соль, стабилизатор (каррагинан), сычужный фермент, сырная закваска, консервант (сорбат калия), краситель (экстракт паприки, бета-каротин)"
+     },
+     "alerjen": [
+      "sut"
+     ],
+     "iz": [],
+     "uyari": []
+    },
+    {
+     "ad": {
+      "tr": "Susamlı burger ekmeği",
+      "en": "Sesame burger bun",
+      "ru": "Булочка для бургера с кунжутом"
+     },
+     "icindekiler": {
+      "tr": "**Buğday unu**, su, şeker, ayçiçek yağı, ekmek mayası, **buğday glüteni**, **susam**, tuz, emülgatör (yağ asitlerinin mono- ve digliseritleri ile diasetil tartarik asit esterleri), enzim (fungal alfa amilaz), antioksidan (askorbik asit), koruyucular (kalsiyum propiyonat, sorbik asit)",
+      "en": "**Wheat flour**, water, sugar, sunflower oil, baker's yeast, **wheat gluten**, **sesame**, salt, emulsifier (mono- and diglycerides of fatty acids and their diacetyl tartaric acid esters), enzyme (fungal alpha-amylase), antioxidant (ascorbic acid), preservatives (calcium propionate, sorbic acid)",
+      "ru": "**Пшеничная мука**, вода, сахар, подсолнечное масло, пекарские дрожжи, **пшеничный глютен**, **кунжут**, соль, эмульгатор (моно- и диглицериды жирных кислот и их эфиры с диацетилвинной кислотой), фермент (грибная альфа-амилаза), антиоксидант (аскорбиновая кислота), консерванты (пропионат кальция, сорбиновая кислота)"
+     },
+     "alerjen": [
+      "bugday",
+      "susam"
+     ],
+     "iz": [],
+     "uyari": []
+    },
+    {
+     "ad": {
+      "tr": "Sandviç ekmeği",
+      "en": "Sandwich bread",
+      "ru": "Булочка для сэндвича"
+     },
+     "icindekiler": {
+      "tr": "**Tam buğday unu**, **buğday unu**, su, tuz, **buğday glüteni**, ekmek mayası, **susam yağı**, emülgatör (yağ asitlerinin mono- ve digliseritleri), enzim (fungal alfa amilaz), koruyucular (kalsiyum propiyonat, sorbik asit)",
+      "en": "**Wholewheat flour**, **wheat flour**, water, salt, **wheat gluten**, baker's yeast, **sesame oil**, emulsifier (mono- and diglycerides of fatty acids), enzyme (fungal alpha-amylase), preservatives (calcium propionate, sorbic acid)",
+      "ru": "**Цельнозерновая пшеничная мука**, **пшеничная мука**, вода, соль, **пшеничный глютен**, пекарские дрожжи, **кунжутное масло**, эмульгатор (моно- и диглицериды жирных кислот), фермент (грибная альфа-амилаза), консерванты (пропионат кальция, сорбиновая кислота)"
+     },
+     "alerjen": [
+      "bugday",
+      "susam"
+     ],
+     "iz": [],
+     "uyari": []
+    },
+    {
+     "ad": {
+      "tr": "Lavaş",
+      "en": "Lavash flatbread",
+      "ru": "Лаваш"
+     },
+     "icindekiler": {
+      "tr": "**Buğday unu**, su, bitkisel yağ (palm, pamuk, kanola, ayçiçeği), nem tutucu (gliserol), tuz, kabartıcılar (sodyum bikarbonat, sodyum asit pirofosfat), emülgatör (yağ asitlerinin mono- ve digliseritleri), koruyucular (potasyum sorbat, kalsiyum propiyonat), asitlik düzenleyiciler (malik asit, sitrik asit)",
+      "en": "**Wheat flour**, water, vegetable oil (palm, cottonseed, rapeseed, sunflower), humectant (glycerol), salt, raising agents (sodium bicarbonate, sodium acid pyrophosphate), emulsifier (mono- and diglycerides of fatty acids), preservatives (potassium sorbate, calcium propionate), acidity regulators (malic acid, citric acid)",
+      "ru": "**Пшеничная мука**, вода, растительное масло (пальмовое, хлопковое, рапсовое, подсолнечное), влагоудерживающий агент (глицерин), соль, разрыхлители (гидрокарбонат натрия, кислый пирофосфат натрия), эмульгатор (моно- и диглицериды жирных кислот), консерванты (сорбат калия, пропионат кальция), регуляторы кислотности (яблочная кислота, лимонная кислота)"
+     },
+     "alerjen": [
+      "bugday"
+     ],
+     "iz": [],
+     "uyari": []
+    },
+    {
+     "ad": {
+      "tr": "Makarna",
+      "en": "Pasta",
+      "ru": "Паста (макароны)"
+     },
+     "icindekiler": {
+      "tr": "**Durum buğdayı irmiği**, su",
+      "en": "**Durum wheat semolina**, water",
+      "ru": "**Крупка из твёрдой пшеницы**, вода"
+     },
+     "alerjen": [
+      "bugday"
+     ],
+     "iz": [],
+     "uyari": []
+    },
+    {
+     "ad": {
+      "tr": "Turşu",
+      "en": "Pickles",
+      "ru": "Маринованные овощи"
+     },
+     "icindekiler": {
+      "tr": "Sebze, su, tuz, asitlik düzenleyici (limon tuzu)",
+      "en": "Vegetables, water, salt, acidity regulator (citric acid)",
+      "ru": "Овощи, вода, соль, регулятор кислотности (лимонная кислота)"
+     },
+     "alerjen": [],
+     "iz": [],
+     "uyari": []
+    }
+   ]
+  }
+ ]
+}

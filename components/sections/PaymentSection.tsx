@@ -23,34 +23,22 @@ const paymentCards = [
   },
 ];
 
-const otherPayments = [
-  {
-    name: "Kredi Kartı",
-    icon: "▣",
-  },
-  {
-    name: "Nakit",
-    icon: "₺",
-  },
-];
+const otherPayments = ["Kredi kartı", "Nakit"];
 
 export default function PaymentSection() {
   return (
-    <section id="payment" className="bg-[#f7f5f2] py-20 lg:py-24">
+    <section id="payment" className="bg-krem py-16 lg:py-24">
       <div className="mx-auto max-w-[1380px] px-6 lg:px-10">
 
         <div className="mb-10">
-          <p className="mb-3 text-sm font-black uppercase tracking-[0.24em] text-primary">
-            Ödeme Yöntemleri
-          </p>
 
-          <h2 className="text-4xl font-black tracking-[-0.04em] sm:text-5xl">
-            Dilediğin şekilde öde.
+          <h2 className="text-4xl sm:text-6xl">
+            Dilediğiniz gibi ödeyin
           </h2>
 
-          <p className="mt-4 max-w-2xl text-lg text-neutral-600">
-            Bird Roti Alanya'da yemek kartları, kredi kartı ve nakit ödeme
-            seçeneklerini kullanabilirsin.
+          <p className="mt-4 max-w-2xl text-lg text-komur/80">
+            Bird Roti Alanya&apos;da yemek kartları, kredi kartı ve nakit ödeme
+            seçeneklerini kullanabilirsiniz.
           </p>
         </div>
 
@@ -58,7 +46,7 @@ export default function PaymentSection() {
           {paymentCards.map((payment) => (
             <div
               key={payment.name}
-              className="flex h-[120px] items-center justify-center rounded-[24px] bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-md"
+              className="flex h-[120px] items-center justify-center rounded-[24px] bg-white p-6"
             >
               <Image
                 src={payment.image}
@@ -72,18 +60,9 @@ export default function PaymentSection() {
         </div>
 
         <div className="mt-4 grid grid-cols-2 gap-4">
-          {otherPayments.map((payment) => (
-            <div
-              key={payment.name}
-              className="flex min-h-[100px] items-center gap-5 rounded-[24px] bg-white px-6 shadow-sm"
-            >
-              <span className="flex h-12 w-12 items-center justify-center rounded-full bg-primary text-xl font-black text-white">
-                {payment.icon}
-              </span>
-
-              <span className="text-lg font-black">
-                {payment.name}
-              </span>
+          {otherPayments.map((ad) => (
+            <div key={ad} className="baslik flex min-h-20 items-center justify-center rounded-[24px] bg-white px-6 text-lg">
+              {ad}
             </div>
           ))}
         </div>

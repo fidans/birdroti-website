@@ -15,26 +15,23 @@ const principles = [
 
 export default function FranchiseSection() {
   return (
-    <section id="franchise" className="bg-[#751f2a] py-24 text-white lg:py-32">
+    <section id="franchise" className="bg-primary py-16 text-krem lg:py-24">
       <div className="mx-auto max-w-[1380px] px-6 lg:px-10">
 
         <div className="max-w-4xl">
-          <p className="mb-4 text-sm font-black uppercase tracking-[0.24em] text-white/60">
-            Franchise
-          </p>
 
-          <h2 className="text-5xl font-black leading-[0.95] tracking-[-0.05em] sm:text-7xl">
+          <h2 className="text-4xl sm:text-6xl">
             Bird Roti büyüyor.
             <br />
             Ama standartlarından ödün vermiyor.
           </h2>
 
-          <p className="mt-8 max-w-3xl text-lg leading-8 text-white/75">
+          <p className="mt-8 max-w-3xl text-lg leading-8 text-krem/75">
             Bird Roti için her şube yalnızca bir işletme değil, markamızın
             misafirle buluştuğu yeni bir noktadır.
           </p>
 
-          <p className="mt-5 max-w-3xl text-lg leading-8 text-white/75">
+          <p className="mt-5 max-w-3xl text-lg leading-8 text-krem/75">
             Bu nedenle ürün kalitesi, reçetelerimiz, mutfak operasyonumuz,
             servis anlayışımız ve marka deneyimimizin aynı standartta
             sürdürülebilmesini önceliklendiriyoruz.
@@ -44,7 +41,7 @@ export default function FranchiseSection() {
             Bu aşamada klasik franchise modelini uygulamıyoruz.
           </p>
 
-          <p className="mt-4 max-w-3xl text-lg leading-8 text-white/75">
+          <p className="mt-4 max-w-3xl text-lg leading-8 text-krem/75">
             Bunun yerine, markamızın büyüme sürecinde şube ortaklığı ve
             işletme ortaklığı gibi daha kontrollü modelleri ilerleyen
             dönemde değerlendirmeyi planlıyoruz.
@@ -61,20 +58,20 @@ export default function FranchiseSection() {
                 {item.title}
               </h3>
 
-              <p className="mt-4 leading-7 text-white/70">
+              <p className="mt-4 leading-7 text-krem/70">
                 {item.text}
               </p>
             </div>
           ))}
         </div>
 
-        <div className="mt-10 rounded-[28px] bg-white p-8 text-[#171717] sm:p-10">
-          <h3 className="text-3xl font-black tracking-[-0.03em]">
+        <div className="mt-10 rounded-[28px] bg-white p-8 text-komur sm:p-10">
+          <h3 className="text-3xl ">
             Doğru zamanda, doğru modelle.
           </h3>
 
-          <p className="mt-4 max-w-3xl leading-7 text-neutral-600">
-            Bird Roti'nin geleceğinde yer almak isteyenler için şube
+          <p className="mt-4 max-w-3xl leading-7 text-komur/80">
+            Bird Roti&apos;nin geleceğinde yer almak isteyenler için şube
             ortaklığı modellerimizi zamanı geldiğinde duyuracağız.
           </p>
         </div>
